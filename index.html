@@ -234,7 +234,7 @@
 
     <h1 id="mainTitle">🏇 汎用モード 🏇</h1>
     
-    <p id="genericWarning" style="text-align: center; font-size: 0.8em; color: #666; line-height: 1.6; margin-bottom: 20px; background: #f9f9f9; padding: 10px; border-radius: 6px; border-left: 4px solid var(--theme-color);">
+    <p id="genericWarning" style="text-align: center; font-size: 0.8em; color: #666; line-height: 1.6; white-space: pre-line; margin-bottom: 20px; background: #f9f9f9; padding: 10px; border-radius: 6px; border-left: 4px solid var(--theme-color);">
         レース条件を選択して、予想の種を蒔いてね！<br>
         ⚠️ 結果は馬番のみで、馬名は出力されません
     </p>
@@ -529,7 +529,14 @@ function checkRaceMode() {
         document.getElementById('mainTitle').innerText = `🏆 ${foundRace.title} 🏆`;
         
         // 特定レース選択時のメッセージ
-        warningEl.innerText = "馬場状態を選択して、予想の種を蒔いてね！\n結果には馬番・馬名・騎手名などが出力されるよ！";
+        const scratchedHorses = (foundRace.horses || [])
+            .map((horse, index) => horse.scratched ? `${index + 1}番${horse.name}` : null)
+            .filter(Boolean);
+        let raceMessage = "馬場状態を選択して、予想の種を蒔いてね！\n結果には馬番・馬名・騎手名などが出力されるよ！";
+        if (scratchedHorses.length > 0) {
+            raceMessage += `\n${scratchedHorses.join("、")}は出走取消のため、予想には入らないよ！`;
+        }
+        warningEl.innerText = raceMessage;
 
     } else {
         isRace = false;
@@ -741,7 +748,12 @@ function generatePrediction() {
         seed = (seed + combined.charCodeAt(i) * (i + 1)) % 1000000;
     }
 
-    let horses = Array.from({length: count}, (_, i) => i + 1);
+    let horses = [];
+    for (let n = 1; n <= count; n++) {
+        const horse = isRace && currentActiveRace ? currentActiveRace.horses[n - 1] : null;
+        if (horse && horse.scratched) continue;
+        horses.push(n);
+    }
     for (let i = horses.length - 1; i > 0; i--) {
         seed = (seed * 9301 + 49297) % 233280;
         const j = Math.floor((seed / 233280) * (i + 1));
@@ -757,8 +769,7 @@ function generatePrediction() {
     let usedWords = [w1, w2, w3].filter(w => w !== "").join("\n");
     if (usedWords) copyText += `蒔いた種：\n${usedWords}\n\n`;
 
-    for(let i = 0; i < 5; i++) {
-        if (i >= count) break;
+    for(let i = 0; i < 5 && i < horses.length; i++) {
         const horseNum = horses[i];
         const waku = getWakuInfo(horseNum, count);
         let infoHtml = "";
