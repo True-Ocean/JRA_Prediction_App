@@ -18,6 +18,9 @@ function element(tagName = '') {
         classList: {remove(name) { classes.delete(name); }, add(name) { classes.add(name); }, contains(name) { return classes.has(name); }, toggle(name, force) { if (force) classes.add(name); else classes.delete(name); }},
         focus() { context.document.activeElement = this; },
         blur() { context.document.activeElement = null; },
+        showModal() { this.open = true; },
+        close() { this.open = false; },
+        getBoundingClientRect() { return {left:10, right:110, top:20, bottom:120}; },
         setAttribute(name, value) { this[name] = value; },
         add(option) { this.options.push(option); },
         replaceChildren(...children) { this.options = children; this.value = children[0]?.value || ''; this.children = children; },
@@ -47,7 +50,7 @@ const context = {
 };
 vm.createContext(context);
 vm.runInContext('let isRace = false, currentActiveRace = null, currentPredictionText = "";', context);
-vm.runInContext(['getWeekendDates','updateDateChoices','updateVenueChoices','updateRaceChoices','setRaceInformation','applySelectedRace','checkRaceMode','validateInputs','handleConditionChange','escapeHtml','generatePrediction','getWakuInfo'].map(functionSource).join('\n'), context);
+vm.runInContext(['getWeekendDates','updateDateChoices','updateVenueChoices','updateRaceChoices','setRaceInformation','applySelectedRace','checkRaceMode','validateInputs','handleConditionChange','escapeHtml','closeResultOnBackdrop','generatePrediction','getWakuInfo'].map(functionSource).join('\n'), context);
 context.updateDateChoices(new Date('2026-12-20T01:00:00Z'));
 assert.deepEqual(get('raceDate').options.map(option => option.textContent), ['-- 選択 --', '2026/12/19（土）', '2026/12/20（日）']);
 assert.equal(get('raceDate').value, '2026-12-20');
@@ -112,6 +115,7 @@ assert.equal(left.children[1].children[1].children[1].children[0].children[0].te
 assert.equal(Boolean(context.validateInputs().raceOk), false);
 context.generatePrediction();
 assert.equal(get('errorMessage').innerText, '馬場状態を選んでください。');
+assert.notEqual(get('resultModal').open, true);
 assert.equal(get('condition').classList.contains('needs-attention'), true);
 assert.equal(context.document.activeElement, get('condition'));
 get('condition').value = '良';
@@ -122,6 +126,13 @@ assert.equal(context.document.activeElement, null);
 get('word1').value = 'テスト';
 assert.equal(Boolean(context.validateInputs().allOk), true);
 context.generatePrediction();
+assert.equal(get('resultModal').open, true);
+context.closeResultOnBackdrop({target:get('resultModal'), clientX:50, clientY:50});
+assert.equal(get('resultModal').open, true);
+context.closeResultOnBackdrop({target:get('resultModal'), clientX:0, clientY:0});
+assert.equal(get('resultModal').open, false);
+context.generatePrediction();
+assert.equal(get('resultModal').open, true);
 assert.match(get('result').innerHTML, /馬[1-5]/);
 assert.match(get('result').innerHTML, /騎手/);
 assert.doesNotMatch(get('result').innerHTML, /馬2/);

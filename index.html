@@ -199,7 +199,13 @@
         button:active { transform: scale(0.98); }
 
         /* 結果表示 */
-        #result { margin-top: 25px; }
+        .result-modal { width: min(560px, calc(100% - 32px)); max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); box-sizing: border-box; padding: 20px; border: 0; border-radius: 12px; background: #fff; color: #333; overflow-y: auto; }
+        .result-modal::backdrop { background: rgba(0, 0, 0, 0.6); }
+        .result-modal #result h3 { margin: 0 0 12px; }
+        .result-actions { display: flex; justify-content: center; gap: 12px; margin-top: 20px; }
+        .result-actions button { width: 48px; height: 48px; padding: 12px; }
+        .result-actions svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .result-actions .x-logo { fill: currentColor; stroke: none; }
         .prediction-card {
             border: 1px solid rgba(0, 0, 0, 0.1); 
             border-radius: 8px; 
@@ -215,7 +221,7 @@
             justify-content: flex-start; 
             padding: 10px 12px; 
             border-bottom: 1px solid #eee;
-            min-width: 320px;
+            min-width: 0;
             box-sizing: border-box;
         }
 
@@ -347,13 +353,20 @@
         <button class="btn-reset" id="resetBtn" onclick="resetToDefault()">種をリセット</button>
     </div>
 
+    <dialog id="resultModal" class="result-modal" aria-label="予想結果" onclick="closeResultOnBackdrop(event)" onclose="document.getElementById('imageModal').style.display='none'">
     <div id="result"></div>
 
-    <div class="button-stack">
-        <button class="btn-save" id="saveBtn" onclick="saveAsImage()" style="background: #FF77FF; display: none;">結果を画像で保存・共有</button>
-        <button class="btn-x" id="xBtn" onclick="postToX()" style="background: #000; display: none;">結果を X にポスト（画像なし）</button>
-        <button class="btn-copy" id="copyBtn" onclick="copyResult()">結果をクリップボードにコピー</button>
+    <div class="result-actions">
+        <button class="btn-save" id="saveBtn" onclick="saveAsImage()" aria-label="結果を画像で保存・共有" title="画像で保存・共有" style="background: #FF77FF; display: none;"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></button>
+        <button class="btn-x" id="xBtn" onclick="postToX()" aria-label="結果をXにポスト（画像なし）" title="Xにポスト" style="background: #000; display: none;"><svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.835L0 1.153h7.594l5.243 6.932zM17.61 20.643h2.039L6.486 3.24H4.298z"/></svg></button>
+        <button class="btn-copy" id="copyBtn" onclick="copyResult()" aria-label="結果をクリップボードにコピー" title="結果をコピー"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button>
     </div>
+    <div id="imageModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; box-sizing:border-box; background:rgba(0,0,0,0.8); z-index:10000; justify-content:center; align-items:center; flex-direction:column; padding: 20px;">
+        <p style="color:white; margin-bottom:15px; font-weight:bold; text-align:center;">画像を長押しして<br>「"写真"に保存」を選択してください</p>
+        <img id="previewImage" style="max-width:100%; max-height:70%; border-radius:8px; box-shadow:0 0 20px rgba(0,0,0,0.5);">
+        <button onclick="document.getElementById('imageModal').style.display='none'" style="margin-top:25px; background:#fff; color:#333; width:auto; padding:12px 40px; border-radius:30px;">閉じる</button>
+    </div>
+    </dialog>
 
     <footer style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #888; font-size: 0.7em; line-height: 1.5;">
         <p style="margin-bottom: 10px;">
@@ -365,12 +378,6 @@
         </p>
     </footer>
 
-</div>
-
-<div id="imageModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:10000; justify-content:center; align-items:center; flex-direction:column; padding: 20px;">
-    <p style="color:white; margin-bottom:15px; font-weight:bold; text-align:center;">画像を長押しして<br>「"写真"に保存」を選択してください</p>
-    <img id="previewImage" style="max-width:100%; max-height:70%; border-radius:8px; box-shadow:0 0 20px rgba(0,0,0,0.5);">
-    <button onclick="document.getElementById('imageModal').style.display='none'" style="margin-top:25px; background:#fff; color:#333; width:auto; padding:12px 40px; border-radius:30px;">閉じる</button>
 </div>
 
 <script>
@@ -760,6 +767,13 @@ function escapeHtml(value) {
     })[char]);
 }
 
+function closeResultOnBackdrop(event) {
+    const dialog = document.getElementById('resultModal');
+    if (event.target !== dialog) return;
+    const bounds = dialog.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+}
+
 function generatePrediction() {
     const errorEl = document.getElementById('errorMessage');
     const showError = (message, scroll = true) => {
@@ -887,6 +901,8 @@ function generatePrediction() {
     document.getElementById('saveBtn').style.display = "block";
     document.getElementById('xBtn').style.display = "block";
     document.getElementById('copyBtn').style.display = "block";
+    const dialog = document.getElementById('resultModal');
+    if (!dialog.open) dialog.showModal();
 }
 
 async function saveAsImage() {
