@@ -106,8 +106,6 @@
         }
         
         h1 { text-align: center; color: #2c3e50; border-bottom: 2px solid var(--theme-color); padding-bottom: 10px; margin-bottom: 20px; font-size: 1.5em; transition: 0.3s; }
-        #genericWarning { display: flex; height: 44px; box-sizing: border-box; overflow-y: auto; }
-        #guideText { margin: auto; white-space: nowrap; font-size: clamp(9px, 2.7vw, 12.8px); }
 
         /* フォーム要素 */
         .form-group { margin-bottom: 15px; display: flex; flex-direction: column; align-items: stretch;}
@@ -275,10 +273,6 @@
 
     <h1 id="mainTitle">🏇 予想するレースを選ぼう 🏇</h1>
     
-    <p id="genericWarning" tabindex="0" style="text-align: center; font-size: 0.8em; color: #666; line-height: 1.6; white-space: pre-line; margin-bottom: 20px; background: #f9f9f9; padding: 10px; border-radius: 6px; border-left: 4px solid var(--theme-color);">
-        <span id="guideText">レース条件、馬場状態を選択して、予想の種を蒔いてね！</span>
-    </p>
-
     <div class="row race-choice-row">
         <div class="form-group race-choice-date">
             <label for="raceDate">開催日</label>
@@ -578,7 +572,6 @@ function checkRaceMode() {
     const distance = document.getElementById('distance').value;
     const weight = document.getElementById('weightType').value;
     const count = document.getElementById('horseCount').value;
-    const warningEl = document.getElementById('genericWarning');   // 注意書き要素を取得
 
     const foundRace = RACE_LIST.find(race => 
         race.raceDate === raceDate && 
@@ -625,9 +618,6 @@ function checkRaceMode() {
             document.getElementById('mainTitle').innerText = "🏇 予想するレースを選ぼう 🏇";
         }
     }
-
-    warningEl.style.display = "flex";
-    warningEl.style.borderLeftColor = "var(--theme-color)";
 
     // 結果表示エリアのリセット
     document.getElementById('copyBtn').style.display = "none";

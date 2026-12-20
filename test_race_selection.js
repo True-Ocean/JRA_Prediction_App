@@ -175,9 +175,7 @@ assert.match(html, /\.race-info-panel \{[^}]*height: 44px; box-sizing: border-bo
 assert.match(html, /\.entry-table thead \{[^}]*clip-path: inset\(50%\)/);
 assert.match(html, /#raceEntries \{ overflow-x: auto; \}/);
 assert.match(html, /\.entry-table th, \.entry-table td \{[^}]*white-space: nowrap;/);
-assert.match(html, /#genericWarning \{ display: flex; height: 44px; box-sizing: border-box; overflow-y: auto; \}/);
-assert.match(html, /#guideText \{ margin: auto; white-space: nowrap;/);
-assert.match(html, /レース条件、馬場状態を選択して、予想の種を蒔いてね！/);
+assert.doesNotMatch(html, /genericWarning|guideText/);
 assert.ok(html.indexOf('id="raceInfoHeading"') < html.indexOf('id="raceEntries"'));
 assert.ok(html.indexOf('id="raceSelector"') < html.indexOf('id="condition"'));
 assert.ok(html.indexOf('id="condition"') < html.indexOf('id="raceInfoHeading"'));
