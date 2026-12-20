@@ -15,6 +15,15 @@ const races = parse(ra, entries);
 assert.equal(races.length, 1);
 assert.equal(races[0].venue, '阪神');
 assert.equal(races[0].distance, '1600');
+assert.equal(races[0].sexRestriction, '牡・牝');
+for (const [code, expected] of [['A11','牡'],['N31','牡・セ'],['023','牝'],['003','']]) {
+    const altered = Buffer.from(ra);
+    altered.write(code, 618, 'ascii');
+    assert.equal(parse(altered, entries)[0].sexRestriction, expected);
+}
+const femaleRace = Buffer.from(ra);
+femaleRace.write('023', 618, 'ascii');
+assert.equal(parse(femaleRace, entries)[0].ageLimit, '2歳 牝');
 assert.equal(races[0].horses[2].scratched, true);
 assert.equal(races[0].horses[0].info, '牡2');
 assert.equal(parse(ra, Buffer.concat([makeEntry(1),makeEntry(2)])).length, 0);

@@ -8,11 +8,11 @@ const TFJV_ROOT = '/Volumes/[C] Windows 11/TFJV';
 const OUTPUT = path.join(__dirname, 'race_list.json');
 const SETTLE_MS = 5 * 60 * 1000;
 
-function weekendDates(now = new Date()) {
+function weekendDates(now = new Date(), mondayRace = false) {
     const jst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
     const day = jst.getUTCDay();
-    const saturday = new Date(Date.UTC(jst.getUTCFullYear(), jst.getUTCMonth(), jst.getUTCDate() + (day === 0 ? -1 : 6 - day)));
-    return [saturday, new Date(saturday.getTime() + 86400000)].map(date => date.toISOString().slice(0, 10));
+    const saturday = new Date(Date.UTC(jst.getUTCFullYear(), jst.getUTCMonth(), jst.getUTCDate() + (day === 0 ? -1 : day === 1 && mondayRace ? -2 : 6 - day)));
+    return [-1, 0, 1, 2].map(offset => new Date(saturday.getTime() + offset * 86400000).toISOString().slice(0, 10));
 }
 
 function readStable(file, now) {
@@ -49,10 +49,19 @@ function mergeDays(existing, days, weekend) {
 function sync({root = TFJV_ROOT, output = OUTPUT, now = new Date()} = {}) {
     const days = [];
     const messages = [];
-    const weekend = weekendDates(now);
+    const jst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+    const today = jst.toISOString().slice(0, 10).replaceAll('-', '');
+    const mondayFile = path.join(root, 'DE_DATA', today.slice(0, 4), `DR${today}.DAT`);
+    const weekend = weekendDates(now, jst.getUTCDay() === 1 && fs.existsSync(mondayFile));
     for (const date of weekend) {
         try { days.push(readDay(root, date, now.getTime())); }
-        catch (error) { messages.push(`${date}: ${error.code === 'ENOENT' ? 'データなし' : error.message}`); }
+        catch (error) {
+            const digits = date.replaceAll('-', '');
+            const dir = path.join(root, 'DE_DATA', digits.slice(0, 4));
+            if (error.code !== 'ENOENT' || date === weekend[1] || date === weekend[2] || fs.existsSync(path.join(dir, `DR${digits}.DAT`)) || fs.existsSync(path.join(dir, `DU${digits}.DAT`))) {
+                messages.push(`${date}: ${error.code === 'ENOENT' ? 'データなし' : error.message}`);
+            }
+        }
     }
     if (!days.length) return {changed: false, messages};
     const original = fs.readFileSync(output);

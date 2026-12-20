@@ -4,8 +4,9 @@ const os = require('node:os');
 const path = require('node:path');
 const { weekendDates, readDay, sync } = require('./sync_tfjv');
 
-assert.deepEqual(weekendDates(new Date('2026-12-20T01:00:00Z')), ['2026-12-19', '2026-12-20']);
-assert.deepEqual(weekendDates(new Date('2026-12-31T15:00:00Z')), ['2027-01-02', '2027-01-03']);
+assert.deepEqual(weekendDates(new Date('2026-12-20T01:00:00Z')), ['2026-12-18', '2026-12-19', '2026-12-20', '2026-12-21']);
+assert.deepEqual(weekendDates(new Date('2026-12-31T15:00:00Z')), ['2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04']);
+assert.deepEqual(weekendDates(new Date('2026-11-23T01:00:00Z'), true), ['2026-11-20', '2026-11-21', '2026-11-22', '2026-11-23']);
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'tfjv-test-'));
 try {
@@ -41,6 +42,24 @@ try {
     assert.throws(() => readDay(tmp, '2026-12-20', new Date('2026-12-20T01:00:00Z').getTime()), /未完成/);
     assert.equal(sync({root:tmp, output, now:new Date('2026-12-20T01:00:00Z')}).changed, false);
     assert.deepEqual(JSON.parse(fs.readFileSync(output)), saved);
+    for (const digits of ['20261121', '20261122', '20261123']) {
+        const changeDate = bytes => Buffer.from(bytes.toString('latin1').replaceAll('20261220', digits), 'latin1');
+        const drHoliday = path.join(dir, `DR${digits}.DAT`);
+        const duHoliday = path.join(dir, `DU${digits}.DAT`);
+        fs.writeFileSync(drHoliday, changeDate(ra));
+        fs.writeFileSync(duHoliday, changeDate(Buffer.concat([1,2,3,4,5].map(entry))));
+        const holidayOld = new Date('2026-11-19T00:00:00Z');
+        fs.utimesSync(drHoliday, holidayOld, holidayOld); fs.utimesSync(duHoliday, holidayOld, holidayOld);
+    }
+    const holidayOutput = path.join(tmp, 'holiday.json');
+    fs.writeFileSync(holidayOutput, JSON.stringify([{raceDate:'2026-11-15'}]));
+    assert.equal(sync({root:tmp, output:holidayOutput, now:new Date('2026-11-21T01:00:00Z')}).changed, true);
+    assert.deepEqual(JSON.parse(fs.readFileSync(holidayOutput)).map(race => race.raceDate), ['2026-11-21', '2026-11-22', '2026-11-23']);
+    assert.equal(sync({root:tmp, output:holidayOutput, now:new Date('2026-11-23T01:00:00Z')}).changed, false);
+    fs.unlinkSync(path.join(dir, 'DU20261123.DAT'));
+    const incomplete = sync({root:tmp, output:holidayOutput, now:new Date('2026-11-23T01:00:00Z')});
+    assert.ok(incomplete.messages.some(message => message.includes('2026-11-23')));
+    assert.ok(JSON.parse(fs.readFileSync(holidayOutput)).some(race => race.raceDate === '2026-11-23'));
     console.log('TFJV自動取り込みテスト成功');
 } finally {
     fs.rmSync(tmp, {recursive: true, force: true});

@@ -7,6 +7,13 @@ const TFJV = (() => {
     const weights = {'1':'ハンデ','2':'別定','3':'馬齢','4':'定量'};
     const grades = {'A':'G1','B':'G2','C':'G3','F':'G1','G':'G2','H':'G3','L':'OP(L)'};
     const classes = {'005':'1勝ｸﾗｽ','010':'2勝ｸﾗｽ','016':'3勝ｸﾗｽ','701':'新馬','703':'未勝利','999':'ｵｰﾌﾟﾝ'};
+    // 競走記号コードに明示された制限のみを表示する。牡・牝と牡・せんは区別する。
+    const sexRestrictions = {
+        'A10':'牡', 'A11':'牡', 'A13':'牡', 'A14':'牡',
+        '020':'牝', '021':'牝', '023':'牝', '024':'牝', 'A20':'牝', 'A21':'牝', 'A23':'牝', 'A24':'牝', 'N20':'牝', 'N21':'牝', 'N23':'牝', 'N24':'牝',
+        '030':'牡・セ', '031':'牡・セ', '033':'牡・セ', '034':'牡・セ', 'A30':'牡・セ', 'A31':'牡・セ', 'A33':'牡・セ', 'A34':'牡・セ', 'N30':'牡・セ', 'N31':'牡・セ',
+        '040':'牡・牝', '041':'牡・牝', '043':'牡・牝', '044':'牡・牝', 'A40':'牡・牝', 'A41':'牡・牝', 'N40':'牡・牝', 'N41':'牡・牝', 'N44':'牡・牝'
+    };
     function records(buffer, prefix, length) {
         const bytes = new Uint8Array(buffer), result = [];
         let start = 0;
@@ -50,10 +57,11 @@ const TFJV = (() => {
                 horses.push({name: field(entry,40,76), info: sex + Number(field(entry,82,84)), jockey: field(entry,122,130), scratched: ['1','2','3'].includes(status)});
             }
             if (horses.length !== count || horses.some(h => !h.name || !h.jockey)) continue;
-            const female = field(b,618,621).slice(1,2) === '2';
+            const sexRestriction = sexRestrictions[field(b,618,621)] || '';
+            const female = sexRestriction === '牝';
             const date = key.slice(0,4) + '-' + key.slice(4,6) + '-' + key.slice(6,8);
             const raceNum = Number(key.slice(14,16)) + 'R';
-            result.push({raceDate:date, title:field(b,32,92) || `${venue} ${raceNum}`, venue, raceNum, ageLimit:age + (female ? ' 牝' : ''), raceClass:grade, track, distance, weightType:weight, horseCount:count, horses});
+            result.push({raceDate:date, title:field(b,32,92) || `${venue} ${raceNum}`, venue, raceNum, ageLimit:age + (female ? ' 牝' : ''), sexRestriction, raceClass:grade, track, distance, weightType:weight, horseCount:count, horses});
         }
         return result;
     }
