@@ -142,7 +142,7 @@
         .race-choice-row .race-selector-wrap select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; z-index: 1; cursor: pointer; }
         #raceSelector option { color: #333; -webkit-text-fill-color: #333; }
         .race-selector-value { display: flex; align-items: center; justify-content: center; height: 100%; box-sizing: border-box; padding: 0 5px; border: 1px solid #ccc; border-radius: 6px; background: #fff; color: #333; -webkit-text-fill-color: #333; font-size: 16px; pointer-events: none; }
-        .race-selector-wrap select:disabled + .race-selector-value { background: #f0f0f0; color: #999; -webkit-text-fill-color: #999; border-color: #ddd; }
+        .race-selector-value.is-disabled { background: #f0f0f0; color: #999; -webkit-text-fill-color: #999; border-color: #ddd; }
         .race-selector-wrap:focus-within .race-selector-value { outline: 2px solid #4a90e2; outline-offset: -2px; }
         #weekendRaceStatus:empty { display: none; }
         .race-info-heading { margin: 0 0 5px; font-size: .85em; color: #555; font-weight: bold; }
@@ -285,7 +285,7 @@
             <select id="raceSelector" onchange="applySelectedRace()" disabled>
                 <option value="-1">-- 選択 --</option>
             </select>
-            <span id="raceSelectorDisplay" class="race-selector-value" aria-hidden="true">-- 選択 --</span>
+            <span id="raceSelectorDisplay" class="race-selector-value is-disabled" aria-hidden="true">-- 選択 --</span>
             </div>
         </div>
         <div class="form-group race-choice-condition">
@@ -452,6 +452,7 @@ function updateRaceChoices() {
         selector.add(new Option(label, index));
     });
     selector.disabled = !venue;
+    document.getElementById('raceSelectorDisplay').classList.toggle('is-disabled', selector.disabled);
     applySelectedRace('-1');
 }
 

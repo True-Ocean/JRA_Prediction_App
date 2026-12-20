@@ -15,7 +15,7 @@ function element(tagName = '') {
     const classes = new Set();
     return {
         tagName, value: '', disabled: false, options: [], style: {}, children: [],
-        classList: {remove(name) { classes.delete(name); }, add(name) { classes.add(name); }, contains(name) { return classes.has(name); }},
+        classList: {remove(name) { classes.delete(name); }, add(name) { classes.add(name); }, contains(name) { return classes.has(name); }, toggle(name, force) { if (force) classes.add(name); else classes.delete(name); }},
         focus() { context.document.activeElement = this; },
         blur() { context.document.activeElement = null; },
         setAttribute(name, value) { this[name] = value; },
@@ -64,12 +64,14 @@ assert.deepEqual(get('raceVenueSelector').options.map(option => option.value), [
 get('raceVenueSelector').value = '阪神';
 context.updateRaceChoices();
 assert.equal(get('raceSelector').disabled, false);
+assert.equal(get('raceSelectorDisplay').classList.contains('is-disabled'), false);
 assert.deepEqual(get('raceSelector').options.map(option => option.textContent), ['-- 選択 --', '1R 未勝利', '2R 新馬', '3R 1勝クラス']);
 assert.equal(get('raceDate').value, '2026-12-19');
 get('raceDate').value = '2026-12-20';
 context.updateVenueChoices();
 assert.deepEqual(get('raceVenueSelector').options.map(option => option.value), ['', '阪神', '中山']);
 assert.equal(get('raceSelector').disabled, true);
+assert.equal(get('raceSelectorDisplay').classList.contains('is-disabled'), true);
 get('raceVenueSelector').value = '阪神';
 context.updateRaceChoices();
 assert.deepEqual(get('raceSelector').options.map(option => option.textContent), ['-- 選択 --', '11R 朝日杯フューチュリティS', '12R テストC', '10R テストT', '9R テストH', '8R テストCS', '7R テストGP']);
