@@ -153,6 +153,10 @@
         .race-info-item dt { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
         .race-info-item dd { margin: 0; font-size: 16px; font-weight: normal; white-space: nowrap; }
         #raceInfoPlaceholder dd { color: #666; font-size: 14px; }
+        @media screen and (max-width: 480px) {
+            .race-info-panel { gap: 0.5em; font-size: 14px; }
+            .race-info-item dd { font-size: 14px; }
+        }
         .entry-details { border-top: 1px solid #ddd; padding: 0 12px 8px; }
         .entry-details summary { cursor: pointer; font-weight: bold; padding: 8px 0; }
         #raceEntries { overflow-x: auto; }
