@@ -134,6 +134,7 @@
         
         /* グリッドレイアウト（スマホでも2列を維持するクラス） */
         .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 5px; }
+        .race-choice-row .form-group { min-width: 0; }
 
         /* ヒントボタン */
         .label-row {
@@ -232,19 +233,28 @@
 
 <div class="container">
 
-    <h1 id="mainTitle">🏇 汎用モード 🏇</h1>
+    <h1 id="mainTitle">🏇 予想するレースを選ぼう 🏇</h1>
     
     <p id="genericWarning" style="text-align: center; font-size: 0.8em; color: #666; line-height: 1.6; white-space: pre-line; margin-bottom: 20px; background: #f9f9f9; padding: 10px; border-radius: 6px; border-left: 4px solid var(--theme-color);">
-        レース条件を選択して、予想の種を蒔いてね！<br>
-        ⚠️ 結果は馬番のみで、馬名は出力されません
+        レース条件を選択して、予想の種を蒔いてね！
     </p>
 
-    <div class="form-group">
-        <label>レース選択</label>
-        <select id="raceSelector" onchange="applySelectedRace()">
-            <option value="-1">自分でレース条件選択</option>
-        </select>
+    <div class="row race-choice-row">
+        <div class="form-group">
+            <label for="raceVenueSelector">競馬場からレース選択</label>
+            <select id="raceVenueSelector" onchange="updateRaceChoices()">
+                <option value="">-- 選択 --</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="raceSelector">レース番号</label>
+            <select id="raceSelector" onchange="applySelectedRace()" disabled>
+                <option value="-1">-- 選択 --</option>
+            </select>
+        </div>
     </div>
+    <p id="weekendRaceStatus" role="status" style="font-size: 0.8em; color: #666;"></p>
+    <div id="raceEntries"></div>
 
     <div class="row">
         <div class="form-group">
@@ -390,9 +400,18 @@
 <script>
 
 let RACE_LIST = [];
+let weekendDates = [];
 let isRace = false;
 let currentActiveRace = null;
 let currentPredictionText = "";
+
+function getWeekendDates(now = new Date()) {
+    const jst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+    const day = jst.getUTCDay();
+    const saturday = new Date(Date.UTC(jst.getUTCFullYear(), jst.getUTCMonth(), jst.getUTCDate() + (day === 0 ? -1 : 6 - day)));
+    const sunday = new Date(saturday.getTime() + 24 * 60 * 60 * 1000);
+    return [saturday.toISOString().slice(0, 10), sunday.toISOString().slice(0, 10)];
+}
 
 window.onload = function() {
     // 日本時間(JST)の現在日付を取得する
@@ -406,6 +425,23 @@ window.onload = function() {
     loadRaceData();
 };
 
+window.addEventListener('resize', fitRaceSelectorText);
+
+function fitRaceSelectorText() {
+    const selector = document.getElementById('raceSelector');
+    const label = selector.selectedOptions[0]?.textContent || '';
+    selector.style.fontSize = '16px';
+    const style = getComputedStyle(selector);
+    const width = selector.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - 4;
+    if (width <= 0 || !label) return;
+    const canvas = document.createElement('canvas');
+    const context = canvas.getContext('2d');
+    if (!context) return;
+    context.font = `${style.fontWeight} 16px ${style.fontFamily}`;
+    const textWidth = context.measureText(label).width;
+    if (textWidth > width) selector.style.fontSize = `${Math.max(1, Math.floor(16 * width / textWidth))}px`;
+}
+
 async function loadRaceData() {
     try {
         // race_list.json を読み込み
@@ -413,24 +449,37 @@ async function loadRaceData() {
         if (!response.ok) throw new Error('データの読み込みに失敗しました');
         
         RACE_LIST = await response.json();
-
-        // 読み込み終わった後にセレクトボックスを構築
-        const selector = document.getElementById('raceSelector');
-        selector.innerHTML = '<option value="-1">自分でレース条件選択</option>'; // 初期化
-        
-        RACE_LIST.forEach((race, index) => {
-            const opt = document.createElement('option');
-            opt.value = index;
-            opt.innerText = race.raceClass + " " + race.title;
-            selector.appendChild(opt);
+        weekendDates = getWeekendDates();
+        const venueSelector = document.getElementById('raceVenueSelector');
+        const weekendRaces = RACE_LIST.filter(race => weekendDates.includes(race.raceDate));
+        [...new Set(weekendRaces.map(race => race.venue))].forEach(venue => {
+            venueSelector.add(new Option(venue, venue));
         });
-
-        selector.value = "-1";
+        document.getElementById('weekendRaceStatus').textContent = weekendRaces.length
+            ? `対象週末：${weekendDates[0]}・${weekendDates[1]}（登録済みレース）`
+            : `対象週末（${weekendDates[0]}・${weekendDates[1]}）のレースデータは登録されていません。`;
         applySelectedRace("-1");
         
     } catch (error) {
         console.error('Error:', error);
     }
+}
+
+function updateRaceChoices() {
+    const venue = document.getElementById('raceVenueSelector').value;
+    const selector = document.getElementById('raceSelector');
+    selector.replaceChildren(new Option('-- 選択 --', '-1'));
+    const matchingRaces = RACE_LIST.filter(race => race.venue === venue && weekendDates.includes(race.raceDate));
+    RACE_LIST.forEach((race, index) => {
+        if (race.venue !== venue || !weekendDates.includes(race.raceDate)) return;
+        const hasName = race.title && race.title !== `${race.venue} ${race.raceNum}`;
+        const sameNumber = matchingRaces.some(other => other.raceNum === race.raceNum && other.raceDate !== race.raceDate);
+        const shortName = hasName ? race.title.replaceAll('ステークス', 'S').replaceAll('カップ', 'C') : '';
+        const label = `${race.raceNum}${shortName ? ' ' + shortName : ''}${sameNumber ? ' ' + race.raceDate.slice(5).replace('-', '/') : ''}`;
+        selector.add(new Option(label, index));
+    });
+    selector.disabled = !venue;
+    applySelectedRace('-1');
 }
 
 function toggleInputsDisabled(isDisabled) {
@@ -447,6 +496,8 @@ function toggleInputsDisabled(isDisabled) {
 function applySelectedRace(forcedIndex = null) {
     const selector = document.getElementById('raceSelector');
     const index = forcedIndex !== null ? forcedIndex : selector.value;
+    fitRaceSelectorText();
+    document.getElementById('raceEntries').replaceChildren();
     const errorEl = document.getElementById('errorMessage');
     if (errorEl) errorEl.classList.remove('show');
 
@@ -473,6 +524,10 @@ function applySelectedRace(forcedIndex = null) {
     
     toggleInputsDisabled(true);
     const race = RACE_LIST[index];
+    for (const [id, value] of [['distance', race.distance], ['horseCount', String(race.horseCount)]]) {
+        const select = document.getElementById(id);
+        if (![...select.options].some(option => option.value === value)) select.add(new Option(id === 'distance' ? value + 'm' : value + '頭', value));
+    }
     document.getElementById('raceDate').value = race.raceDate;
     document.getElementById('venue').value = race.venue;
     document.getElementById('raceNum').value = race.raceNum;
@@ -488,10 +543,21 @@ function applySelectedRace(forcedIndex = null) {
     document.getElementById('word3').value = "";
     updateTheme();
     checkRaceMode();
+    const details = document.createElement('details');
+    const summary = document.createElement('summary');
+    summary.textContent = '出馬表を表示';
+    details.appendChild(summary);
+    const list = document.createElement('ol');
+    race.horses.forEach(horse => {
+        const item = document.createElement('li');
+        item.textContent = `${horse.name} ${horse.info} ${horse.jockey}${horse.scratched ? '（取消・除外）' : ''}`;
+        list.appendChild(item);
+    });
+    details.appendChild(list);
+    document.getElementById('raceEntries').appendChild(details);
 }
 
 function checkRaceMode() {
-    const raceSelector = document.getElementById('raceSelector'); // セレクトボックスの状態を取得
     const raceDate = document.getElementById('raceDate').value;
     const venue = document.getElementById('venue').value;
     const raceNum = document.getElementById('raceNum').value;
@@ -526,7 +592,9 @@ function checkRaceMode() {
     if (foundRace) {
         isRace = true;
         currentActiveRace = foundRace;
-        document.getElementById('mainTitle').innerText = `🏆 ${foundRace.title} 🏆`;
+        const hasRaceName = foundRace.title && foundRace.title !== `${foundRace.venue} ${foundRace.raceNum}`;
+        const title = hasRaceName ? foundRace.title : `${foundRace.venue} ${foundRace.raceNum} ${foundRace.ageLimit} ${foundRace.raceClass.replace('ｸﾗｽ', 'クラス')}`;
+        document.getElementById('mainTitle').innerText = `🏆 ${title} 🏆`;
         
         // 特定レース選択時のメッセージ
         const scratchedHorses = (foundRace.horses || [])
@@ -547,13 +615,13 @@ function checkRaceMode() {
         const aVal = document.getElementById('ageLimit').value;
         const cVal = document.getElementById('raceClass').value;
 
-        // 項目が未選択の場合は「汎用モード」とし、揃っていたら「競馬場・R・条件」を表示
+        // 項目が揃ったら「競馬場・R・条件」を表示
         if (vVal && nVal && aVal && cVal) {
             document.getElementById('mainTitle').innerText = `🏇 ${vVal} ${nVal} ${aVal} ${cVal} 🏇`;
         } else {
-            document.getElementById('mainTitle').innerText = "🏇 汎用モード 🏇";
+            document.getElementById('mainTitle').innerText = "🏇 予想するレースを選ぼう 🏇";
         }
-        warningEl.innerText = "レース条件を選択して、予想の種を蒔いてね！\n⚠️ 結果は馬番のみで、馬名は出力されません🙇‍♂️";
+        warningEl.innerText = "レース条件を選択して、予想の種を蒔いてね！";
 
     }
 
@@ -735,7 +803,8 @@ function generatePrediction() {
 
     let seed = 0;
 
-    const titleText = document.getElementById('mainTitle').innerText;
+    // 表示タイトルを変更しても、登録済みレースの予想結果を維持する。
+    const titleText = isRace && currentActiveRace ? `🏆 ${currentActiveRace.title} 🏆` : document.getElementById('mainTitle').innerText;
     const combined = titleText + date + venue + raceNum + 
                      document.getElementById('ageLimit').value + 
                      document.getElementById('raceClass').value + 

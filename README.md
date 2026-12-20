@@ -42,6 +42,18 @@ This is a web-based prediction utility for JRA (Japan Racing Association) horse 
 
 ## 🚀 How to Use
 
+### レースを選ぶ
+
+日本時間の今週末（土・日）に登録済みレースがある競馬場を選んでから、開催日とレース名を確認してレース番号を選びます。日曜日は前日の土曜日を含み、月〜土曜日は次の土・日を対象にします。登録がない週末は競馬場を表示しません。登録済みの出馬表を表示できます。取消・騎手変更などの速報データには対応していないため、最新情報は別途ご確認ください。
+
+### TFJVのデータを更新する
+
+1. TFJVで通常のデータ登録を手動で行います。
+2. このプロジェクトのCodexチャットで「データ更新」と指示します。自分で実行する場合は、プロジェクトのフォルダで `node sync_tfjv.js` を実行します。
+3. 取り込み結果を確認し、公開する場合はご自身でGitHubへデプロイします。GitHubへの送信・公開は自動では行いません。
+
+取り込み処理はTFJV本体の `DE_DATA` 内の当週末のDR・DUファイルを読み取り専用で参照し、検証できた開催日を `race_list.json` に反映します。取り込めた時点で対象の週末以外のレースは削除し、同じ週末の未更新の日は残します。どちらの日も取り込めない場合は、既存データを変更しません。更新直後のファイルは少なくとも5分待ち、登録レースをすべて変換できない日は更新を見送ります。Windowsのドライブが利用できる状態で実行してください。TFJVの速報データは取り込まないため、取消や騎手変更の最新情報は別途確認してください。テストは `node test_sync_tfjv.js` で実行できます。
+
 1. **Configure the Race**: Select a major race from the list or manually set the venue and conditions (Distance, Track, Weight, etc.).
 2. **Input Seeds**: Type in up to three keywords. These can be anything—from your lunch to your lucky number.
 3. **Generate**: Click "Sow the Seed!" to view the top 5 predicted horses.

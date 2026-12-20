@@ -1,66 +1,7508 @@
 [
   {
-    "raceDate": "2026-11-29",
-    "title": "ジャパンカップ",
-    "venue": "東京",
-    "raceNum": "12R",
-    "track": "芝",
-    "distance": "2400",
-    "ageLimit": "3歳上",
-    "raceClass": "G1",
-    "weightType": "定量",
-    "horseCount": 18,
+    "raceDate": "2026-12-19",
+    "title": "中山 1R",
+    "venue": "中山",
+    "raceNum": "1R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1200",
+    "weightType": "馬齢",
+    "horseCount": 16,
     "horses": [
-      { "name": "ヘデントール", "info": "牡5", "jockey": "マーカン" },
-      { "name": "コスモキュランダ", "info": "牡5", "jockey": "丹内祐次" },
-      { "name": "メイショウタバル", "info": "牡5", "jockey": "武豊" },
-      { "name": "クロワデュノール", "info": "牡4", "jockey": "C.デムーロ" },
-      { "name": "シェイクユアハート", "info": "牡6", "jockey": "古川吉洋" },
-      { "name": "マスカレードボール", "info": "牡4", "jockey": "ルメール" },
-      { "name": "ファイアンクランツ", "info": "牡4", "jockey": "モレイラ" },
-      { "name": "オンブズマン", "info": "牡5", "jockey": "ビュイック" },
-      { "name": "カランダガン", "info": "セ5", "jockey": "バルザロ" },
-      { "name": "ミニーホーク", "info": "牝4", "jockey": "ムーア" },
-      { "name": "ヴェルテンベルク", "info": "牡6", "jockey": "横山典弘" },
-      { "name": "テアオ", "info": "牡4", "jockey": "トーレス" },
-      { "name": "アーバンシック", "info": "牡5", "jockey": "ブーシャ" },
-      { "name": "タガノデュード", "info": "牡5", "jockey": "M.デムーロ" },
-      { "name": "エキサイトバイオ", "info": "牡4", "jockey": "荻野極" },
-      { "name": "ダノンデサイル", "info": "牡5", "jockey": "戸崎圭太" },
-      { "name": "ゴリアット", "info": "セ6", "jockey": "スミヨン" },
-      { "name": "エシカルダイヤモンド", "info": "セ6", "jockey": "坂井瑠星" }
+      {
+        "name": "マイトレーヤー",
+        "info": "牡2",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "イチザハッピー",
+        "info": "牝2",
+        "jockey": "小林脩斗",
+        "scratched": false
+      },
+      {
+        "name": "カゼノセイレイ",
+        "info": "牝2",
+        "jockey": "的場勇人",
+        "scratched": false
+      },
+      {
+        "name": "フランベリー",
+        "info": "牝2",
+        "jockey": "木幡育也",
+        "scratched": false
+      },
+      {
+        "name": "スノーノート",
+        "info": "牝2",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "カレラ",
+        "info": "牡2",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "ニシノドリーマー",
+        "info": "牝2",
+        "jockey": "野中悠太",
+        "scratched": false
+      },
+      {
+        "name": "サザンレガシー",
+        "info": "牝2",
+        "jockey": "杉原誠人",
+        "scratched": false
+      },
+      {
+        "name": "サンクレセント",
+        "info": "牝2",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "クロヌドーレ",
+        "info": "牝2",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "サイモンオリエント",
+        "info": "牡2",
+        "jockey": "横山武史",
+        "scratched": false
+      },
+      {
+        "name": "ジンクピリチオン",
+        "info": "牡2",
+        "jockey": "永野猛蔵",
+        "scratched": false
+      },
+      {
+        "name": "サノノベリー",
+        "info": "牝2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ダノンマローネ",
+        "info": "牡2",
+        "jockey": "横山典弘",
+        "scratched": false
+      },
+      {
+        "name": "ヤマニンスペッキオ",
+        "info": "牡2",
+        "jockey": "江田照男",
+        "scratched": false
+      },
+      {
+        "name": "コーズサム",
+        "info": "牡2",
+        "jockey": "谷原柚希",
+        "scratched": false
+      }
     ]
   },
   {
-    "raceDate": "2026-11-29",
-    "title": "京阪杯",
-    "venue": "京都",
-    "raceNum": "12R",
+    "raceDate": "2026-12-19",
+    "title": "中山 2R",
+    "venue": "中山",
+    "raceNum": "2R",
+    "ageLimit": "2歳 牝",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "セイウンラミエル",
+        "info": "牝2",
+        "jockey": "永野猛蔵",
+        "scratched": false
+      },
+      {
+        "name": "オペレッタテソーロ",
+        "info": "牝2",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "レムニスケート",
+        "info": "牝2",
+        "jockey": "柴田大知",
+        "scratched": false
+      },
+      {
+        "name": "ラルコ",
+        "info": "牝2",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "エルエシック",
+        "info": "牝2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "チークキス",
+        "info": "牝2",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "クシャナーダ",
+        "info": "牝2",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "フジセイフウ",
+        "info": "牝2",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "ベルグラース",
+        "info": "牝2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "ゴールデンダンス",
+        "info": "牝2",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "テリオスブギ",
+        "info": "牝2",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "アマンドショコラ",
+        "info": "牝2",
+        "jockey": "江田照男",
+        "scratched": false
+      },
+      {
+        "name": "イタリアンキッス",
+        "info": "牝2",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "ルージュロア",
+        "info": "牝2",
+        "jockey": "小林脩斗",
+        "scratched": false
+      },
+      {
+        "name": "ヘヴンリーワールド",
+        "info": "牝2",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "スミダコンジャク",
+        "info": "牝2",
+        "jockey": "的場勇人",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中山 3R",
+    "venue": "中山",
+    "raceNum": "3R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
     "track": "芝",
-    "distance": "1200",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "コンクレデンツァ",
+        "info": "牡2",
+        "jockey": "武藤雅",
+        "scratched": false
+      },
+      {
+        "name": "サトノエスパーダ",
+        "info": "牡2",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "マイネルヘルリッヒ",
+        "info": "牡2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "コックコート",
+        "info": "牡2",
+        "jockey": "小林脩斗",
+        "scratched": false
+      },
+      {
+        "name": "ニシノメガミサマ",
+        "info": "牝2",
+        "jockey": "永野猛蔵",
+        "scratched": false
+      },
+      {
+        "name": "カペラテソーロ",
+        "info": "牡2",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "コスモフィデリタス",
+        "info": "牡2",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "ホウオウビリーヴ",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "ロードキャピタル",
+        "info": "牡2",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "ガガインフェルノ",
+        "info": "牡2",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "ブレッシングロード",
+        "info": "牡2",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "プレママドンナ",
+        "info": "牝2",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "ラブジェンヌ",
+        "info": "牝2",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "メイダイ",
+        "info": "牝2",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "コンフィアル",
+        "info": "牡2",
+        "jockey": "横山武史",
+        "scratched": false
+      },
+      {
+        "name": "セイウントレジャ",
+        "info": "セ2",
+        "jockey": "野中悠太",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中山 4R",
+    "venue": "中山",
+    "raceNum": "4R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "メガブーン",
+        "info": "牡2",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "アマランテ",
+        "info": "牝2",
+        "jockey": "石川裕紀",
+        "scratched": false
+      },
+      {
+        "name": "ジーティートリオン",
+        "info": "牡2",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "ブラックバレル",
+        "info": "牡2",
+        "jockey": "横山武史",
+        "scratched": false
+      },
+      {
+        "name": "マルゴ",
+        "info": "牝2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "ミラコローサ",
+        "info": "牝2",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "ダンディゾン",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "サザンミコマレディ",
+        "info": "牝2",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "レッドアブソルート",
+        "info": "牡2",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "クラール",
+        "info": "牝2",
+        "jockey": "吉田豊",
+        "scratched": false
+      },
+      {
+        "name": "タイキモンブラン",
+        "info": "牡2",
+        "jockey": "木幡育也",
+        "scratched": false
+      },
+      {
+        "name": "エバーサニーサイド",
+        "info": "牝2",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "ワイズシリウス",
+        "info": "牡2",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "クリュソス",
+        "info": "牡2",
+        "jockey": "矢野貴之",
+        "scratched": false
+      },
+      {
+        "name": "ルヴァンアレー",
+        "info": "牡2",
+        "jockey": "内田博幸",
+        "scratched": false
+      },
+      {
+        "name": "ウイントレゾール",
+        "info": "牡2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中山 5R",
+    "venue": "中山",
+    "raceNum": "5R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "芝",
+    "distance": "2000",
+    "weightType": "馬齢",
+    "horseCount": 15,
+    "horses": [
+      {
+        "name": "グコウイザン",
+        "info": "牡2",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "オベロンテソーロ",
+        "info": "牡2",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "スリーブレイヴ",
+        "info": "牡2",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "ラディアントボンド",
+        "info": "牡2",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "アナザーサタディ",
+        "info": "牡2",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "トーケンジンライム",
+        "info": "牝2",
+        "jockey": "江田照男",
+        "scratched": false
+      },
+      {
+        "name": "ワイワイエンペラー",
+        "info": "牡2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ルーラーインパクト",
+        "info": "牡2",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "トロワクロンヌ",
+        "info": "牝2",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "カントアンジェリコ",
+        "info": "牝2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "ダブルブル",
+        "info": "牡2",
+        "jockey": "矢野貴之",
+        "scratched": false
+      },
+      {
+        "name": "フィールブリスフル",
+        "info": "セ2",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "セントベルナール",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "ジェントルブリーズ",
+        "info": "牝2",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "タブラリウム",
+        "info": "牡2",
+        "jockey": "横山武史",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中山 6R",
+    "venue": "中山",
+    "raceNum": "6R",
+    "ageLimit": "2歳 牝",
+    "raceClass": "新馬",
+    "track": "芝",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "キタノウインクル",
+        "info": "牝2",
+        "jockey": "小林脩斗",
+        "scratched": false
+      },
+      {
+        "name": "マーゴットミニョン",
+        "info": "牝2",
+        "jockey": "矢野貴之",
+        "scratched": false
+      },
+      {
+        "name": "モドゥットゥイオ",
+        "info": "牝2",
+        "jockey": "黛弘人",
+        "scratched": false
+      },
+      {
+        "name": "スプロケット",
+        "info": "牝2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "ダンスチャフト",
+        "info": "牝2",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "ソノルミネッセンス",
+        "info": "牝2",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "セラフィムボニータ",
+        "info": "牝2",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "キョウエイナン",
+        "info": "牝2",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "サマーグリーン",
+        "info": "牝2",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "ゼフィール",
+        "info": "牝2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "マグノリアキッス",
+        "info": "牝2",
+        "jockey": "横山武史",
+        "scratched": false
+      },
+      {
+        "name": "シスタリーララ",
+        "info": "牝2",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "パラダイスイエロー",
+        "info": "牝2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ジュールウールー",
+        "info": "牝2",
+        "jockey": "木幡育也",
+        "scratched": false
+      },
+      {
+        "name": "ブリリアントアイズ",
+        "info": "牝2",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "ジョアサクリー",
+        "info": "牝2",
+        "jockey": "武豊",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中山 7R",
+    "venue": "中山",
+    "raceNum": "7R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ジョンディミーレ",
+        "info": "牡2",
+        "jockey": "江田照男",
+        "scratched": false
+      },
+      {
+        "name": "スキエンティア",
+        "info": "牡2",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "エプリダルジャン",
+        "info": "牡2",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "モッキンバード",
+        "info": "牝2",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "レッドマウロア",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "アイアムスグレモノ",
+        "info": "牡2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "マイネルクロカータ",
+        "info": "牡2",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "インヴィディア",
+        "info": "牡2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "ブロンクス",
+        "info": "牡2",
+        "jockey": "岩田康誠",
+        "scratched": false
+      },
+      {
+        "name": "エスアンヴィユ",
+        "info": "牡2",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "ニューマン",
+        "info": "牡2",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "コルシカ",
+        "info": "牡2",
+        "jockey": "内田博幸",
+        "scratched": false
+      },
+      {
+        "name": "フォルミナンテ",
+        "info": "牡2",
+        "jockey": "的場勇人",
+        "scratched": false
+      },
+      {
+        "name": "ナムラダックス",
+        "info": "牡2",
+        "jockey": "杉原誠人",
+        "scratched": false
+      },
+      {
+        "name": "エコロガレル",
+        "info": "牡2",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "ケープルグラン",
+        "info": "牡2",
+        "jockey": "武藤雅",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中山 8R",
+    "venue": "中山",
+    "raceNum": "8R",
     "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1200",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "パシーヴ",
+        "info": "牡4",
+        "jockey": "石橋脩",
+        "scratched": false
+      },
+      {
+        "name": "シスター",
+        "info": "牝4",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "エルムラント",
+        "info": "牡4",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "ハニーオーケストラ",
+        "info": "牝3",
+        "jockey": "永野猛蔵",
+        "scratched": false
+      },
+      {
+        "name": "ヴェネチアンキング",
+        "info": "牡3",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ブーケドリス",
+        "info": "牝3",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "ステラノヴァ",
+        "info": "牡4",
+        "jockey": "横山武史",
+        "scratched": false
+      },
+      {
+        "name": "ガールネクストドア",
+        "info": "牝4",
+        "jockey": "嶋田純次",
+        "scratched": false
+      },
+      {
+        "name": "マイネルステラート",
+        "info": "牡4",
+        "jockey": "矢野貴之",
+        "scratched": false
+      },
+      {
+        "name": "アースミューズ",
+        "info": "牝4",
+        "jockey": "横山典弘",
+        "scratched": false
+      },
+      {
+        "name": "フロウアンドライム",
+        "info": "牡4",
+        "jockey": "杉原誠人",
+        "scratched": false
+      },
+      {
+        "name": "ショーモッシュ",
+        "info": "セ4",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "マーガレットクレア",
+        "info": "牝3",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "ネクストブレイク",
+        "info": "牡6",
+        "jockey": "武藤雅",
+        "scratched": false
+      },
+      {
+        "name": "パープルガーネット",
+        "info": "牝3",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "チケットトゥヘブン",
+        "info": "牡4",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "ひいらぎ賞",
+    "venue": "中山",
+    "raceNum": "9R",
+    "ageLimit": "2歳",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "馬齢",
+    "horseCount": 8,
+    "horses": [
+      {
+        "name": "アヴィアトーレ",
+        "info": "牡2",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "モンビスキュイ",
+        "info": "牝2",
+        "jockey": "矢野貴之",
+        "scratched": false
+      },
+      {
+        "name": "トゥザファイナル",
+        "info": "牡2",
+        "jockey": "Ｍ．デム",
+        "scratched": false
+      },
+      {
+        "name": "フィリオソラーレ",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "レッドシーカー",
+        "info": "セ2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "ラードンチェイス",
+        "info": "牡2",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "サトノフルーク",
+        "info": "牡2",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "スパリエーラ",
+        "info": "牝2",
+        "jockey": "横山和生",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "香取特別",
+    "venue": "中山",
+    "raceNum": "10R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "2400",
+    "weightType": "定量",
+    "horseCount": 9,
+    "horses": [
+      {
+        "name": "シャローファースト",
+        "info": "牡3",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "エンマ",
+        "info": "牡4",
+        "jockey": "石橋脩",
+        "scratched": false
+      },
+      {
+        "name": "エーデル",
+        "info": "牝5",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "トクシースタローン",
+        "info": "牡7",
+        "jockey": "Ｍ．デム",
+        "scratched": false
+      },
+      {
+        "name": "リラゲイル",
+        "info": "牡4",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "ジェーケーボンバー",
+        "info": "牡4",
+        "jockey": "永野猛蔵",
+        "scratched": false
+      },
+      {
+        "name": "タケルムサシ",
+        "info": "牡3",
+        "jockey": "岩田康誠",
+        "scratched": false
+      },
+      {
+        "name": "スカイドゥエラー",
+        "info": "牡8",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "ホークライト",
+        "info": "セ4",
+        "jockey": "佐々木大",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "ターコイズステークス",
+    "venue": "中山",
+    "raceNum": "11R",
+    "ageLimit": "3歳上 牝",
     "raceClass": "G3",
-    "weightType": "別定",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "ハンデ",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ミアネーロ",
+        "info": "牝5",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "エリカエクスプレス",
+        "info": "牝4",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "ワイドラトゥール",
+        "info": "牝5",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "タイセイボーグ",
+        "info": "牝3",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "ランフォーヴァウ",
+        "info": "牝4",
+        "jockey": "石川裕紀",
+        "scratched": false
+      },
+      {
+        "name": "リラボニート",
+        "info": "牝5",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "サキドリトッケン",
+        "info": "牝3",
+        "jockey": "永野猛蔵",
+        "scratched": false
+      },
+      {
+        "name": "セフィロ",
+        "info": "牝6",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "ナムラコスモス",
+        "info": "牝3",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "マピュース",
+        "info": "牝4",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "ウイントワイライト",
+        "info": "牝4",
+        "jockey": "横山典弘",
+        "scratched": false
+      },
+      {
+        "name": "ジョイフルニュース",
+        "info": "牝4",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "ドロップオブライト",
+        "info": "牝7",
+        "jockey": "岩田康誠",
+        "scratched": false
+      },
+      {
+        "name": "マスターソアラ",
+        "info": "牝3",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "ワタシマツワ",
+        "info": "牝4",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "ルージュソリテール",
+        "info": "牝4",
+        "jockey": "横山武史",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中山 12R",
+    "venue": "中山",
+    "raceNum": "12R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1200",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "モリノレッドスター",
+        "info": "牝5",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "メッエフアパラ",
+        "info": "牡5",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "エコロシード",
+        "info": "牡3",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "サザンウォリアー",
+        "info": "牡3",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "キャッチアシーフ",
+        "info": "牡3",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "オオナミコナミ",
+        "info": "牝5",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "タイセイディアマン",
+        "info": "牡4",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "アルジェンタージョ",
+        "info": "牝5",
+        "jockey": "永野猛蔵",
+        "scratched": false
+      },
+      {
+        "name": "チャロ",
+        "info": "セ4",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "エンプレスフレーム",
+        "info": "牝4",
+        "jockey": "矢野貴之",
+        "scratched": false
+      },
+      {
+        "name": "タッカージーティー",
+        "info": "牝4",
+        "jockey": "横山典弘",
+        "scratched": false
+      },
+      {
+        "name": "ドナカルナバル",
+        "info": "牝4",
+        "jockey": "江田照男",
+        "scratched": false
+      },
+      {
+        "name": "ビップムーラン",
+        "info": "牝3",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "ニシノクードクール",
+        "info": "牝4",
+        "jockey": "武藤雅",
+        "scratched": false
+      },
+      {
+        "name": "フィールマイプラン",
+        "info": "牡3",
+        "jockey": "横山武史",
+        "scratched": false
+      },
+      {
+        "name": "アリエスキング",
+        "info": "牡5",
+        "jockey": "西村淳也",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中京 1R",
+    "venue": "中京",
+    "raceNum": "1R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "サザンヴィターレ",
+        "info": "牝2",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "タイセイパーシスト",
+        "info": "牡2",
+        "jockey": "吉原寛人",
+        "scratched": false
+      },
+      {
+        "name": "ブリガディア",
+        "info": "牡2",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "ユイノキャッツアイ",
+        "info": "牡2",
+        "jockey": "長岡禎仁",
+        "scratched": false
+      },
+      {
+        "name": "ヴィクトールジェイ",
+        "info": "牡2",
+        "jockey": "鮫島良太",
+        "scratched": false
+      },
+      {
+        "name": "ムーチョブロンコ",
+        "info": "牡2",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "ルクスマグナ",
+        "info": "牡2",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "コロラート",
+        "info": "セ2",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "セイトゥゴールド",
+        "info": "牡2",
+        "jockey": "川端海翼",
+        "scratched": false
+      },
+      {
+        "name": "エーオープリマ",
+        "info": "牝2",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ダノンアズール",
+        "info": "牡2",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ナムラアラバイ",
+        "info": "牡2",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "ナムラクロエ",
+        "info": "牝2",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "バトルディーバ",
+        "info": "牝2",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "フレイムオブキング",
+        "info": "牡2",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "スイートモンブラン",
+        "info": "牝2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中京 2R",
+    "venue": "中京",
+    "raceNum": "2R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "サトノロザリー",
+        "info": "牝3",
+        "jockey": "亀田温心",
+        "scratched": false
+      },
+      {
+        "name": "ゴンタ",
+        "info": "牡3",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "メトロポリターナ",
+        "info": "牝5",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "アチーヴァー",
+        "info": "牡3",
+        "jockey": "荻野琢真",
+        "scratched": false
+      },
+      {
+        "name": "トーアエレクトラム",
+        "info": "牝3",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "リバーソニック",
+        "info": "牡3",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "シーリュウシー",
+        "info": "牡5",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "タリスマン",
+        "info": "牡5",
+        "jockey": "伊藤工真",
+        "scratched": false
+      },
+      {
+        "name": "ケイアイアマゾン",
+        "info": "牡3",
+        "jockey": "藤懸貴志",
+        "scratched": false
+      },
+      {
+        "name": "アメリカンスタイル",
+        "info": "牡3",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "トライデント",
+        "info": "セ5",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "メイショウセンドウ",
+        "info": "牡3",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "キングプロフィット",
+        "info": "牡5",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "ジューンセクレタ",
+        "info": "牡3",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "ホットゥトロット",
+        "info": "牡3",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "タナハシ",
+        "info": "牡4",
+        "jockey": "国分優作",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中京 3R",
+    "venue": "中京",
+    "raceNum": "3R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1200",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ツァレヴナ",
+        "info": "牝3",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "メイショウハッケイ",
+        "info": "牝3",
+        "jockey": "高倉稜",
+        "scratched": false
+      },
+      {
+        "name": "タイセイブロウ",
+        "info": "牡5",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ミラビリオン",
+        "info": "牡3",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "レオナルドスター",
+        "info": "セ5",
+        "jockey": "荻野琢真",
+        "scratched": false
+      },
+      {
+        "name": "タイガーロード",
+        "info": "牡3",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "グランデスフィーダ",
+        "info": "牡6",
+        "jockey": "吉原寛人",
+        "scratched": false
+      },
+      {
+        "name": "ビスケットアソート",
+        "info": "牡3",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "ミスターバッドガイ",
+        "info": "牡3",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "ジーティーエスピ",
+        "info": "牡4",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "フリッシュ",
+        "info": "牡3",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "エイユーサクラ",
+        "info": "牝3",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "マイネルブリオン",
+        "info": "牡4",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "オンザノアール",
+        "info": "牝3",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "アイアンナックル",
+        "info": "牡3",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "ワンウェイトゥヘル",
+        "info": "牡4",
+        "jockey": "石神深道",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中京 4R",
+    "venue": "中京",
+    "raceNum": "4R",
+    "ageLimit": "2歳 牝",
+    "raceClass": "未勝利",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "バードギール",
+        "info": "牝2",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "ラッパースヴィル",
+        "info": "牝2",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "エデンヴァレー",
+        "info": "牝2",
+        "jockey": "亀田温心",
+        "scratched": false
+      },
+      {
+        "name": "タッカーヴィーチェ",
+        "info": "牝2",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "ヴェスタル",
+        "info": "牝2",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "アニエーネ",
+        "info": "牝2",
+        "jockey": "吉原寛人",
+        "scratched": false
+      },
+      {
+        "name": "メイショウポポラス",
+        "info": "牝2",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "モンシャルム",
+        "info": "牝2",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "グラスクインビー",
+        "info": "牝2",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "イグナイトフィール",
+        "info": "牝2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ダノンキューブ",
+        "info": "牝2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "ニクスフィリア",
+        "info": "牝2",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ナミオトノヒビキ",
+        "info": "牝2",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ナムラキャロル",
+        "info": "牝2",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "ウィンザーローズ",
+        "info": "牝2",
+        "jockey": "川又賢治",
+        "scratched": false
+      },
+      {
+        "name": "ペルチュザート",
+        "info": "牝2",
+        "jockey": "酒井学",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中京 5R",
+    "venue": "中京",
+    "raceNum": "5R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "シビックミニスター",
+        "info": "牝2",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "オースミルーナ",
+        "info": "牝2",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "セレナオトワ",
+        "info": "牝2",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "エクセルスレーブ",
+        "info": "牡2",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "カウペンス",
+        "info": "牡2",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "メイショウホクト",
+        "info": "牡2",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "ミクニブレイブ",
+        "info": "牡2",
+        "jockey": "吉原寛人",
+        "scratched": false
+      },
+      {
+        "name": "バンブーウォッチ",
+        "info": "牝2",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "ノボリジャズダンス",
+        "info": "牝2",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "キタノデンジャラス",
+        "info": "牡2",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "ユイノネライウチ",
+        "info": "牡2",
+        "jockey": "長岡禎仁",
+        "scratched": false
+      },
+      {
+        "name": "ジャンブルビー",
+        "info": "牡2",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "ゴーゴーノリチャン",
+        "info": "牝2",
+        "jockey": "水沼元輝",
+        "scratched": false
+      },
+      {
+        "name": "グレートディール",
+        "info": "牡2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "マナアウラ",
+        "info": "牝2",
+        "jockey": "川端海翼",
+        "scratched": false
+      },
+      {
+        "name": "アオイノランチ",
+        "info": "牝2",
+        "jockey": "藤懸貴志",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中京 6R",
+    "venue": "中京",
+    "raceNum": "6R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "芝",
+    "distance": "2000",
+    "weightType": "馬齢",
     "horseCount": 18,
     "horses": [
-      { "name": "ジェニファー", "info": "牝5", "jockey": "松山弘平" },
-      { "name": "モズナナスター", "info": "牝4", "jockey": "吉田隼人" },
-      { "name": "ヤブサメ", "info": "牡5", "jockey": "田山旺佑" },
-      { "name": "オタルエバー", "info": "牡7", "jockey": "岩田康誠" },
-      { "name": "レイビア", "info": "牡4", "jockey": "佐々木大輔" },
-      { "name": "インブロリオ", "info": "牝4", "jockey": "川田将雅" },
-      { "name": "リリージョワ", "info": "牝3", "jockey": "浜中俊" },
-      { "name": "ゾンニッヒ", "info": "牡8", "jockey": "田口貫太" },
-      { "name": "メイショウソラフネ", "info": "牡7", "jockey": "幸英明" },
-      { "name": "ルシード", "info": "牡4", "jockey": "鮫島克駿" },
-      { "name": "インビンシブルパパ", "info": "牡5", "jockey": "小沢大仁" },
-      { "name": "デアヴェローチェ", "info": "牝3", "jockey": "北村友一" },
-      { "name": "ヨシノイースター", "info": "牡8", "jockey": "角田大和" },
-      { "name": "クラスペディア", "info": "牡4", "jockey": "小崎綾也" },
-      { "name": "フォーゲル", "info": "牡3", "jockey": "池添謙一" },
-      { "name": "ビッグシーザー", "info": "牡6", "jockey": "斎藤新", "scratched": true },
-      { "name": "ナムラクララ", "info": "牝4", "jockey": "吉村誠之" },
-      { "name": "エーティーマクフィ", "info": "牡7", "jockey": "富田暁" }
+      {
+        "name": "ヴェルソドルチェ",
+        "info": "牝2",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "ポルターガイスト",
+        "info": "牡2",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "ナイトインチュニス",
+        "info": "牡2",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "ピュティアス",
+        "info": "牡2",
+        "jockey": "亀田温心",
+        "scratched": false
+      },
+      {
+        "name": "マンハッタンモーン",
+        "info": "牡2",
+        "jockey": "加藤雄真",
+        "scratched": false
+      },
+      {
+        "name": "スロノス",
+        "info": "牡2",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "アルフレッド",
+        "info": "牡2",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "ワンダーラヴグッド",
+        "info": "牝2",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "パッションノーヴァ",
+        "info": "牡2",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ゾーン",
+        "info": "牡2",
+        "jockey": "高倉稜",
+        "scratched": false
+      },
+      {
+        "name": "プリームスリール",
+        "info": "牝2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "オーロラトレイル",
+        "info": "牝2",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "ラスリーズプレミア",
+        "info": "牡2",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "トウシンシーザー",
+        "info": "牡2",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "ミクニエクリプス",
+        "info": "牡2",
+        "jockey": "吉原寛人",
+        "scratched": false
+      },
+      {
+        "name": "アルバドラータ",
+        "info": "牡2",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "ポエジア",
+        "info": "牝2",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ローザベッラ",
+        "info": "牝2",
+        "jockey": "柴田裕一",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中京 7R",
+    "venue": "中京",
+    "raceNum": "7R",
+    "ageLimit": "3歳上 牝",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ラグナトーレ",
+        "info": "牝4",
+        "jockey": "川又賢治",
+        "scratched": false
+      },
+      {
+        "name": "サルワールカミーズ",
+        "info": "牝3",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "エコロストーム",
+        "info": "牝3",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "ワイルドミュール",
+        "info": "牝3",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "ベルソテイラ",
+        "info": "牝3",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "カルダモン",
+        "info": "牝3",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "ギンケイ",
+        "info": "牝3",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ウンナターシャ",
+        "info": "牝3",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "サクラパステル",
+        "info": "牝4",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ブルーメサンライズ",
+        "info": "牝3",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "コイタマチャン",
+        "info": "牝3",
+        "jockey": "荻野琢真",
+        "scratched": false
+      },
+      {
+        "name": "グラシアムヘール",
+        "info": "牝3",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "リリーズブルーム",
+        "info": "牝5",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "メイショウバスク",
+        "info": "牝4",
+        "jockey": "近藤翔月",
+        "scratched": false
+      },
+      {
+        "name": "ブーケドグレイス",
+        "info": "牝5",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "サリーチェ",
+        "info": "牝4",
+        "jockey": "亀田温心",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "２０２６ヤングジョッキーズシリーズファイナルラウンド中京１戦",
+    "venue": "中京",
+    "raceNum": "8R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "2000",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ウインヘリオドール",
+        "info": "牡4",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ケイツールピア",
+        "info": "牝5",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "コレデヨカロウ",
+        "info": "牡3",
+        "jockey": "松本一心",
+        "scratched": false
+      },
+      {
+        "name": "レッドレグルス",
+        "info": "セ3",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "サイモンノーブル",
+        "info": "牡4",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "ピエナオルフェ",
+        "info": "牡5",
+        "jockey": "大久保友",
+        "scratched": false
+      },
+      {
+        "name": "アドミラルシップ",
+        "info": "牡5",
+        "jockey": "新庄海誠",
+        "scratched": false
+      },
+      {
+        "name": "チャイボーグ",
+        "info": "牝6",
+        "jockey": "藤田凌駕",
+        "scratched": false
+      },
+      {
+        "name": "シュプリームレルム",
+        "info": "牡3",
+        "jockey": "加藤雄真",
+        "scratched": false
+      },
+      {
+        "name": "サウジバラード",
+        "info": "牡3",
+        "jockey": "水沼元輝",
+        "scratched": false
+      },
+      {
+        "name": "ブリガンティン",
+        "info": "牡3",
+        "jockey": "長谷川蓮",
+        "scratched": false
+      },
+      {
+        "name": "ジェゼロ",
+        "info": "牡4",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ユメシルベ",
+        "info": "牝3",
+        "jockey": "高橋優",
+        "scratched": false
+      },
+      {
+        "name": "ウルフマン",
+        "info": "牡3",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "カフェブーケット",
+        "info": "牡4",
+        "jockey": "近藤翔月",
+        "scratched": false
+      },
+      {
+        "name": "パーシャングレー",
+        "info": "牡3",
+        "jockey": "中山遥人",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "スポーツ報知杯クリスマスローズステークス",
+    "venue": "中京",
+    "raceNum": "9R",
+    "ageLimit": "2歳",
+    "raceClass": "ｵｰﾌﾟﾝ",
+    "track": "芝",
+    "distance": "1200",
+    "weightType": "別定",
+    "horseCount": 11,
+    "horses": [
+      {
+        "name": "タイフーンナイン",
+        "info": "牝2",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "ダイメイビッグボス",
+        "info": "牡2",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ミラクルサリチャン",
+        "info": "牝2",
+        "jockey": "吉原寛人",
+        "scratched": false
+      },
+      {
+        "name": "ショウナンカノア",
+        "info": "牝2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "シグレ",
+        "info": "牝2",
+        "jockey": "高倉稜",
+        "scratched": false
+      },
+      {
+        "name": "コパノアクション",
+        "info": "牝2",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "ダイシンドラゴン",
+        "info": "牡2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "タナコクシテンホウ",
+        "info": "牡2",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "ベニーバローズ",
+        "info": "牡2",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ベルメサージュ",
+        "info": "牝2",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "ジャスパートレノ",
+        "info": "牡2",
+        "jockey": "松本大輝",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "２０２６ヤングジョッキーズシリーズファイナルラウンド中京２戦",
+    "venue": "中京",
+    "raceNum": "10R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "サンコンクエスト",
+        "info": "牝4",
+        "jockey": "藤田凌駕",
+        "scratched": false
+      },
+      {
+        "name": "フォーワンセルフ",
+        "info": "牡7",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "テンクウジョー",
+        "info": "牡5",
+        "jockey": "長谷川蓮",
+        "scratched": false
+      },
+      {
+        "name": "タイセイピューマ",
+        "info": "牡5",
+        "jockey": "加藤雄真",
+        "scratched": false
+      },
+      {
+        "name": "ピコテンダー",
+        "info": "牝4",
+        "jockey": "水沼元輝",
+        "scratched": false
+      },
+      {
+        "name": "フェデルミエール",
+        "info": "牝4",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "セレーノ",
+        "info": "牝3",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "サイモンルモンド",
+        "info": "セ9",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "プチブール",
+        "info": "牝5",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "モカラマーズ",
+        "info": "牡4",
+        "jockey": "近藤翔月",
+        "scratched": false
+      },
+      {
+        "name": "アスゴッド",
+        "info": "牡4",
+        "jockey": "高橋優",
+        "scratched": false
+      },
+      {
+        "name": "シュレン",
+        "info": "牝4",
+        "jockey": "中山遥人",
+        "scratched": false
+      },
+      {
+        "name": "ザハント",
+        "info": "セ4",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "タマモジャスミン",
+        "info": "牝4",
+        "jockey": "新庄海誠",
+        "scratched": false
+      },
+      {
+        "name": "ショコラキュイ",
+        "info": "牡3",
+        "jockey": "松本一心",
+        "scratched": false
+      },
+      {
+        "name": "ダイシンリンク",
+        "info": "牡4",
+        "jockey": "大久保友",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "尾頭橋ステークス",
+    "venue": "中京",
+    "raceNum": "11R",
+    "ageLimit": "3歳上",
+    "raceClass": "3勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "定量",
+    "horseCount": 12,
+    "horses": [
+      {
+        "name": "アラレタバシル",
+        "info": "牡5",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "ミスタージーティー",
+        "info": "牡5",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "ロードヴォイジャー",
+        "info": "牡4",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ケーヴァラ",
+        "info": "牡5",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "タマモキャリコ",
+        "info": "セ5",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "タガノアバンドーネ",
+        "info": "牡3",
+        "jockey": "吉原寛人",
+        "scratched": false
+      },
+      {
+        "name": "ロカヒ",
+        "info": "牡4",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "ジョータルマエ",
+        "info": "セ6",
+        "jockey": "鮫島良太",
+        "scratched": false
+      },
+      {
+        "name": "ドラゴン",
+        "info": "牡4",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "ショウサンジョージ",
+        "info": "牡4",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "メイショウシナノ",
+        "info": "牡6",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ロフティストーリー",
+        "info": "牝4",
+        "jockey": "亀田温心",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "中京 12R",
+    "venue": "中京",
+    "raceNum": "12R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "1400",
+    "weightType": "定量",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "タイキオーベロン",
+        "info": "牡4",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ペプチドドリーム",
+        "info": "牡3",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "セクシーマージュ",
+        "info": "牝4",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "ヤマニンアレシス",
+        "info": "牡3",
+        "jockey": "鮫島良太",
+        "scratched": false
+      },
+      {
+        "name": "コヴェナント",
+        "info": "牝4",
+        "jockey": "水沼元輝",
+        "scratched": false
+      },
+      {
+        "name": "ラプランセス",
+        "info": "牝3",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "ホーリーステップ",
+        "info": "牝3",
+        "jockey": "藤懸貴志",
+        "scratched": false
+      },
+      {
+        "name": "マテンロウカナロア",
+        "info": "牡4",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "スリラーナイト",
+        "info": "牝3",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "ペールノエル",
+        "info": "セ4",
+        "jockey": "亀田温心",
+        "scratched": false
+      },
+      {
+        "name": "ベルサ",
+        "info": "牝4",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "カズノダイジョウ",
+        "info": "牝3",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "シャインフォーミー",
+        "info": "牝3",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "フロンティエール",
+        "info": "牡4",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ソリスディエス",
+        "info": "牡4",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "トワニ",
+        "info": "牝3",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ベイリークロア",
+        "info": "牡4",
+        "jockey": "荻野琢真",
+        "scratched": false
+      },
+      {
+        "name": "モンシーク",
+        "info": "牡3",
+        "jockey": "斎藤新",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 1R",
+    "venue": "阪神",
+    "raceNum": "1R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "レイティス",
+        "info": "牝2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "テンカ",
+        "info": "牝2",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "キングゴールド",
+        "info": "牡2",
+        "jockey": "加藤祥太",
+        "scratched": false
+      },
+      {
+        "name": "ムーンパッセ",
+        "info": "牡2",
+        "jockey": "和田陽希",
+        "scratched": false
+      },
+      {
+        "name": "スティルラブハー",
+        "info": "牡2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "インユアスカイ",
+        "info": "牡2",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "カルネアデス",
+        "info": "牡2",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "エルタワー",
+        "info": "牡2",
+        "jockey": "横山琉人",
+        "scratched": false
+      },
+      {
+        "name": "ダイシンレジウス",
+        "info": "牡2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ルクシエル",
+        "info": "牡2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ルクスラモン",
+        "info": "牡2",
+        "jockey": "古川奈穂",
+        "scratched": false
+      },
+      {
+        "name": "テーオーダーウィン",
+        "info": "牡2",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "ノーブルヴィジョン",
+        "info": "牝2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "ヴィルダースヴィル",
+        "info": "牡2",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "ユウスカイ",
+        "info": "牡2",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "フィオッコローザ",
+        "info": "牝2",
+        "jockey": "浜中俊",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 2R",
+    "venue": "阪神",
+    "raceNum": "2R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "芝",
+    "distance": "1200",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ワンダープレマ",
+        "info": "牝2",
+        "jockey": "太宰啓介",
+        "scratched": false
+      },
+      {
+        "name": "オーシンヒマワリ",
+        "info": "牝2",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "マッセート",
+        "info": "牝2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "インワンズブラッド",
+        "info": "牡2",
+        "jockey": "古川奈穂",
+        "scratched": false
+      },
+      {
+        "name": "ジョワイエトワール",
+        "info": "牝2",
+        "jockey": "古川吉洋",
+        "scratched": false
+      },
+      {
+        "name": "ジャストワナフライ",
+        "info": "牡2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ヴァシロピタ",
+        "info": "牝2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "リボンロゼッタ",
+        "info": "牝2",
+        "jockey": "川須栄彦",
+        "scratched": false
+      },
+      {
+        "name": "ヴィシュヌ",
+        "info": "牡2",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "ロンリーマン",
+        "info": "牡2",
+        "jockey": "吉田隼人",
+        "scratched": false
+      },
+      {
+        "name": "ヴィヴィアンリーチ",
+        "info": "牝2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "プラナベルデ",
+        "info": "牝2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "フライウィズユー",
+        "info": "牝2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "アレオクール",
+        "info": "牝2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "スターオブザイヤー",
+        "info": "牝2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "ウインガウェイン",
+        "info": "牡2",
+        "jockey": "加藤祥太",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 3R",
+    "venue": "阪神",
+    "raceNum": "3R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 15,
+    "horses": [
+      {
+        "name": "メイワモットキラリ",
+        "info": "牡2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "スナークゴーギャン",
+        "info": "牡2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "ジェントル",
+        "info": "牡2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "キタノライコウ",
+        "info": "牡2",
+        "jockey": "古川吉洋",
+        "scratched": false
+      },
+      {
+        "name": "テクノロージア",
+        "info": "牡2",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "カクエイ",
+        "info": "牡2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "シグナルカード",
+        "info": "牡2",
+        "jockey": "川須栄彦",
+        "scratched": false
+      },
+      {
+        "name": "リベロスピリット",
+        "info": "牡2",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "ベヒル",
+        "info": "セ2",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "ローザセレステ",
+        "info": "牡2",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "ウィモウェ",
+        "info": "牡2",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "ダルマパワー",
+        "info": "牡2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "アルギエバ",
+        "info": "牡2",
+        "jockey": "浜中俊",
+        "scratched": false
+      },
+      {
+        "name": "タイセイアレグロ",
+        "info": "牡2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "ゴルトシェーン",
+        "info": "牡2",
+        "jockey": "吉田隼人",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 4R",
+    "venue": "阪神",
+    "raceNum": "4R",
+    "ageLimit": "3歳上",
+    "raceClass": "ｵｰﾌﾟﾝ",
+    "track": "障害",
+    "distance": "3110",
+    "weightType": "別定",
+    "horseCount": 14,
+    "horses": [
+      {
+        "name": "サマーアゲイン",
+        "info": "牡5",
+        "jockey": "金子光希",
+        "scratched": false
+      },
+      {
+        "name": "アルヴィア",
+        "info": "牡5",
+        "jockey": "中村将之",
+        "scratched": false
+      },
+      {
+        "name": "アルマーザアミール",
+        "info": "牡5",
+        "jockey": "小牧加矢",
+        "scratched": false
+      },
+      {
+        "name": "ロードオールライト",
+        "info": "牡5",
+        "jockey": "小坂忠士",
+        "scratched": false
+      },
+      {
+        "name": "ビーンスターク",
+        "info": "セ5",
+        "jockey": "大江原圭",
+        "scratched": false
+      },
+      {
+        "name": "コンバスチョン",
+        "info": "セ7",
+        "jockey": "黒岩悠",
+        "scratched": false
+      },
+      {
+        "name": "ゲレル",
+        "info": "牝4",
+        "jockey": "上野翔",
+        "scratched": false
+      },
+      {
+        "name": "ハーバーライト",
+        "info": "牡5",
+        "jockey": "難波剛健",
+        "scratched": false
+      },
+      {
+        "name": "エーオーキング",
+        "info": "牡4",
+        "jockey": "江田勇亮",
+        "scratched": false
+      },
+      {
+        "name": "サルサロッサ",
+        "info": "牝7",
+        "jockey": "伴啓太",
+        "scratched": false
+      },
+      {
+        "name": "コスモゴレアドール",
+        "info": "牡7",
+        "jockey": "坂口智康",
+        "scratched": false
+      },
+      {
+        "name": "ブラックシールド",
+        "info": "牡7",
+        "jockey": "小野寺祐",
+        "scratched": false
+      },
+      {
+        "name": "タガノバルコス",
+        "info": "牡7",
+        "jockey": "高田潤",
+        "scratched": false
+      },
+      {
+        "name": "トーアマリシテン",
+        "info": "セ5",
+        "jockey": "五十嵐雄",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 5R",
+    "venue": "阪神",
+    "raceNum": "5R",
+    "ageLimit": "2歳 牝",
+    "raceClass": "新馬",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "馬齢",
+    "horseCount": 14,
+    "horses": [
+      {
+        "name": "ラグーナロサ",
+        "info": "牝2",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "イミセリノス",
+        "info": "牝2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "カッチーニ",
+        "info": "牝2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "ナムラナニー",
+        "info": "牝2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "ミクニエンプレス",
+        "info": "牝2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "ベルオナチュレル",
+        "info": "牝2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "エトルリア",
+        "info": "牝2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ジェニードール",
+        "info": "牝2",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "ミッキーペンダント",
+        "info": "牝2",
+        "jockey": "浜中俊",
+        "scratched": false
+      },
+      {
+        "name": "アイワナビーア",
+        "info": "牝2",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "ヴァイスクレスト",
+        "info": "牝2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ゴッドアマルフィ",
+        "info": "牝2",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "エイシンリュイール",
+        "info": "牝2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "エバーフラッシュ",
+        "info": "牝2",
+        "jockey": "川田将雅",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 6R",
+    "venue": "阪神",
+    "raceNum": "6R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 12,
+    "horses": [
+      {
+        "name": "サンパレイユ",
+        "info": "牡2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "リサーガム",
+        "info": "牡2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "ウィザードビルド",
+        "info": "牡2",
+        "jockey": "横山琉人",
+        "scratched": false
+      },
+      {
+        "name": "ディナンドリー",
+        "info": "牡2",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "キャディクラシコ",
+        "info": "牝2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "タイキブルーイエン",
+        "info": "牡2",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "イージーピージー",
+        "info": "牡2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "エクラシャルム",
+        "info": "牝2",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "スマートピークス",
+        "info": "牡2",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "パパラッチ",
+        "info": "牝2",
+        "jockey": "岩部純二",
+        "scratched": false
+      },
+      {
+        "name": "ジュビリー",
+        "info": "セ2",
+        "jockey": "田村太雅",
+        "scratched": false
+      },
+      {
+        "name": "フォールライン",
+        "info": "牝2",
+        "jockey": "松若風馬",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 7R",
+    "venue": "阪神",
+    "raceNum": "7R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "芝",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "ランドジャイアンツ",
+        "info": "牡2",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "タガノフリアン",
+        "info": "牡2",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "セブンサークル",
+        "info": "牡2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "スペクトリオン",
+        "info": "牡2",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "ダブルブロッサム",
+        "info": "牝2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ゼヴィウス",
+        "info": "牡2",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "サターンテソーロ",
+        "info": "牡2",
+        "jockey": "和田陽希",
+        "scratched": false
+      },
+      {
+        "name": "ドナズエクリプス",
+        "info": "牡2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ジーエゴイスト",
+        "info": "牡2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "ルクスグレイス",
+        "info": "牝2",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "エイカイコールマン",
+        "info": "牡2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "フューチャー",
+        "info": "牡2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "キュールエポルト",
+        "info": "牝2",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "ラッキースパークル",
+        "info": "牡2",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "ニューイントリーグ",
+        "info": "牡2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ヒグマドン",
+        "info": "牡2",
+        "jockey": "太宰啓介",
+        "scratched": false
+      },
+      {
+        "name": "ロードムーブオン",
+        "info": "牡2",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "インディゴアワー",
+        "info": "牡2",
+        "jockey": "横山琉人",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 8R",
+    "venue": "阪神",
+    "raceNum": "8R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "定量",
+    "horseCount": 10,
+    "horses": [
+      {
+        "name": "ゲタリア",
+        "info": "牡3",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "レッドホット",
+        "info": "セ3",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "インターポーザー",
+        "info": "牡4",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "アメリカンバー",
+        "info": "牡4",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ココロヅヨサ",
+        "info": "牡3",
+        "jockey": "浜中俊",
+        "scratched": false
+      },
+      {
+        "name": "チェイスザウィンド",
+        "info": "牡5",
+        "jockey": "木幡初也",
+        "scratched": false
+      },
+      {
+        "name": "レッドフレーザー",
+        "info": "牡3",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "メイショウオグマ",
+        "info": "セ7",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "クラックショット",
+        "info": "セ3",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "エチゴドラゴン",
+        "info": "牡3",
+        "jockey": "松若風馬",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "ポインセチアステークス",
+    "venue": "阪神",
+    "raceNum": "9R",
+    "ageLimit": "2歳",
+    "raceClass": "ｵｰﾌﾟﾝ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "別定",
+    "horseCount": 12,
+    "horses": [
+      {
+        "name": "サンライズレガシー",
+        "info": "牡2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ティエルニート",
+        "info": "牝2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "ニシノマサムネ",
+        "info": "牡2",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "ワンダーマーベル",
+        "info": "牡2",
+        "jockey": "横山琉人",
+        "scratched": false
+      },
+      {
+        "name": "ストライクアロー",
+        "info": "牡2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "リーチツモドライチ",
+        "info": "牡2",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "エコロヴァルド",
+        "info": "牡2",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "エピドゥブレ",
+        "info": "牡2",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "ヤマニンガルブ",
+        "info": "牡2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "デュランバローズ",
+        "info": "牡2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "チュウワアーチ",
+        "info": "牡2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ユイノリュウギ",
+        "info": "牡2",
+        "jockey": "木幡初也",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "境港特別",
+    "venue": "阪神",
+    "raceNum": "10R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "2400",
+    "weightType": "定量",
+    "horseCount": 9,
+    "horses": [
+      {
+        "name": "ニュークレド",
+        "info": "牡4",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "シホノペルフェット",
+        "info": "牡4",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "メディテラニアン",
+        "info": "牡4",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "スズカミエール",
+        "info": "牝5",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "アルベリック",
+        "info": "牡5",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "ハイディージェン",
+        "info": "セ5",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "レイクラシック",
+        "info": "牝3",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "ライフセービング",
+        "info": "牡5",
+        "jockey": "古川吉洋",
+        "scratched": false
+      },
+      {
+        "name": "メイショウナルカミ",
+        "info": "牡3",
+        "jockey": "幸英明",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "タンザナイトステークス",
+    "venue": "阪神",
+    "raceNum": "11R",
+    "ageLimit": "3歳上",
+    "raceClass": "ｵｰﾌﾟﾝ",
+    "track": "芝",
+    "distance": "1200",
+    "weightType": "ハンデ",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "プロトポロス",
+        "info": "牡6",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "テーオーダヴィンチ",
+        "info": "牡8",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "ティニア",
+        "info": "牡6",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "ブーケファロス",
+        "info": "牡6",
+        "jockey": "木幡初也",
+        "scratched": false
+      },
+      {
+        "name": "ジャスパーディビネ",
+        "info": "牡4",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "シュタールヴィント",
+        "info": "牡6",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "フィオライア",
+        "info": "牝5",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "ベイビーキッス",
+        "info": "牝4",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ウイングレイテスト",
+        "info": "牡9",
+        "jockey": "松岡正海",
+        "scratched": false
+      },
+      {
+        "name": "メイショウソラフネ",
+        "info": "牡7",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "ウインモナーク",
+        "info": "牡7",
+        "jockey": "横山琉人",
+        "scratched": false
+      },
+      {
+        "name": "サンアントワーヌ",
+        "info": "牝3",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ナムラローズマリー",
+        "info": "牝5",
+        "jockey": "吉田隼人",
+        "scratched": false
+      },
+      {
+        "name": "シンバーシア",
+        "info": "牝5",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "デュガ",
+        "info": "セ7",
+        "jockey": "古川吉洋",
+        "scratched": false
+      },
+      {
+        "name": "アクートゥス",
+        "info": "セ6",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-19",
+    "title": "阪神 12R",
+    "venue": "阪神",
+    "raceNum": "12R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "1200",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "クイーンズデイ",
+        "info": "牝4",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "マナボニート",
+        "info": "牝3",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "メランコリニスタ",
+        "info": "牝3",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "デイトナチャンプ",
+        "info": "牡3",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "シーグルロス",
+        "info": "牝3",
+        "jockey": "古川奈穂",
+        "scratched": false
+      },
+      {
+        "name": "グッドピース",
+        "info": "牡3",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "スイミーユニバンス",
+        "info": "牝6",
+        "jockey": "浜中俊",
+        "scratched": false
+      },
+      {
+        "name": "スネーフリンガ",
+        "info": "牝4",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "ミキノバカラ",
+        "info": "牡4",
+        "jockey": "太宰啓介",
+        "scratched": false
+      },
+      {
+        "name": "タナスーペルノーバ",
+        "info": "牡3",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "ルージュサウダージ",
+        "info": "牝3",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "ツーネサーン",
+        "info": "牡5",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "マウンテンバローズ",
+        "info": "牡3",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "スウィッチインラヴ",
+        "info": "牝3",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "シュブロンレーヴル",
+        "info": "牝5",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "パリコレジェンヌ",
+        "info": "牝4",
+        "jockey": "松山弘平",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 1R",
+    "venue": "中山",
+    "raceNum": "1R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1200",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "キーチパティーナ",
+        "info": "牡2",
+        "jockey": "石橋脩",
+        "scratched": false
+      },
+      {
+        "name": "ナバラ",
+        "info": "牡2",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "アルノチャン",
+        "info": "牝2",
+        "jockey": "木幡初也",
+        "scratched": false
+      },
+      {
+        "name": "ブルーリボン",
+        "info": "牝2",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "ジャストピーチー",
+        "info": "牝2",
+        "jockey": "杉原誠人",
+        "scratched": false
+      },
+      {
+        "name": "メテオテソーロ",
+        "info": "牡2",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "ヴェルデノヴァ",
+        "info": "牡2",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "ミツカネブレイブ",
+        "info": "牝2",
+        "jockey": "黛弘人",
+        "scratched": false
+      },
+      {
+        "name": "ニシノムホウモノ",
+        "info": "牡2",
+        "jockey": "野中悠太",
+        "scratched": false
+      },
+      {
+        "name": "ルスデルカミーノ",
+        "info": "牡2",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "パルジャニア",
+        "info": "牡2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ファイティングボス",
+        "info": "牡2",
+        "jockey": "嶋田純次",
+        "scratched": false
+      },
+      {
+        "name": "クロノスフィア",
+        "info": "牝2",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "ノアヴェルテ",
+        "info": "牡2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "オフピステ",
+        "info": "牡2",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "アンバーバレット",
+        "info": "牡2",
+        "jockey": "横山和生",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 2R",
+    "venue": "中山",
+    "raceNum": "2R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "フェデュデスタン",
+        "info": "牡2",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "スペシャルブレンド",
+        "info": "牡2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "サンプラザマツモト",
+        "info": "牝2",
+        "jockey": "木幡初也",
+        "scratched": false
+      },
+      {
+        "name": "クリムゾンペタル",
+        "info": "牡2",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "ロジグローリー",
+        "info": "牡2",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "ルミエールノット",
+        "info": "牡2",
+        "jockey": "吉田豊",
+        "scratched": false
+      },
+      {
+        "name": "タカシーズ",
+        "info": "牡2",
+        "jockey": "松岡正海",
+        "scratched": false
+      },
+      {
+        "name": "コスモセイント",
+        "info": "セ2",
+        "jockey": "岩田康誠",
+        "scratched": false
+      },
+      {
+        "name": "フレンドクール",
+        "info": "牝2",
+        "jockey": "水沼元輝",
+        "scratched": false
+      },
+      {
+        "name": "グランレーヴ",
+        "info": "牡2",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "アニマルセンス",
+        "info": "牡2",
+        "jockey": "黛弘人",
+        "scratched": false
+      },
+      {
+        "name": "リキマル",
+        "info": "牡2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "セレスタイト",
+        "info": "牡2",
+        "jockey": "杉原誠人",
+        "scratched": false
+      },
+      {
+        "name": "アークレイリ",
+        "info": "牡2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ハワイミソロジー",
+        "info": "牡2",
+        "jockey": "嶋田純次",
+        "scratched": false
+      },
+      {
+        "name": "プロテウス",
+        "info": "牡2",
+        "jockey": "佐々木大",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 3R",
+    "venue": "中山",
+    "raceNum": "3R",
+    "ageLimit": "2歳 牝",
+    "raceClass": "未勝利",
+    "track": "芝",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "コイゾラ",
+        "info": "牝2",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "エンポリアム",
+        "info": "牝2",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "サントシャペル",
+        "info": "牝2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "ディアム",
+        "info": "牝2",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "ラヴレイン",
+        "info": "牝2",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "マデイラシトリン",
+        "info": "牝2",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "リゼスカーレット",
+        "info": "牝2",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "ライフオンマーズ",
+        "info": "牝2",
+        "jockey": "吉田豊",
+        "scratched": false
+      },
+      {
+        "name": "ウイニングレイ",
+        "info": "牝2",
+        "jockey": "松岡正海",
+        "scratched": false
+      },
+      {
+        "name": "タンタトリス",
+        "info": "牝2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ファジュルナ",
+        "info": "牝2",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "ウィナーズチェック",
+        "info": "牝2",
+        "jockey": "岩田康誠",
+        "scratched": false
+      },
+      {
+        "name": "ユースフルゼスト",
+        "info": "牝2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ライヴテキーラ",
+        "info": "牝2",
+        "jockey": "野中悠太",
+        "scratched": false
+      },
+      {
+        "name": "ケイツーラリ",
+        "info": "牝2",
+        "jockey": "石橋脩",
+        "scratched": false
+      },
+      {
+        "name": "サラサシンシアズ",
+        "info": "牝2",
+        "jockey": "菅原明良",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 4R",
+    "venue": "中山",
+    "raceNum": "4R",
+    "ageLimit": "3歳上",
+    "raceClass": "未勝利",
+    "track": "障害",
+    "distance": "2880",
+    "weightType": "定量",
+    "horseCount": 12,
+    "horses": [
+      {
+        "name": "ディアスポラ",
+        "info": "牡5",
+        "jockey": "井上敏樹",
+        "scratched": false
+      },
+      {
+        "name": "ノーブルスカイ",
+        "info": "牡5",
+        "jockey": "小野寺祐",
+        "scratched": false
+      },
+      {
+        "name": "トラマンダーレ",
+        "info": "セ6",
+        "jockey": "坂口智康",
+        "scratched": false
+      },
+      {
+        "name": "トータルクラリティ",
+        "info": "セ4",
+        "jockey": "高田潤",
+        "scratched": false
+      },
+      {
+        "name": "ダスク",
+        "info": "牡6",
+        "jockey": "小坂忠士",
+        "scratched": false
+      },
+      {
+        "name": "デルニエジョイ",
+        "info": "牡3",
+        "jockey": "難波剛健",
+        "scratched": false
+      },
+      {
+        "name": "ヴィーデ",
+        "info": "セ4",
+        "jockey": "上野翔",
+        "scratched": false
+      },
+      {
+        "name": "グラウンドビート",
+        "info": "セ5",
+        "jockey": "五十嵐雄",
+        "scratched": false
+      },
+      {
+        "name": "ソリダリティ",
+        "info": "牡7",
+        "jockey": "小牧加矢",
+        "scratched": false
+      },
+      {
+        "name": "ゴルデールスカー",
+        "info": "牡6",
+        "jockey": "中村将之",
+        "scratched": false
+      },
+      {
+        "name": "マイネルニコラス",
+        "info": "牡7",
+        "jockey": "水沼元輝",
+        "scratched": false
+      },
+      {
+        "name": "サラフィエル",
+        "info": "セ7",
+        "jockey": "大江原圭",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 5R",
+    "venue": "中山",
+    "raceNum": "5R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "マンリーダッシュ",
+        "info": "牡2",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "ファーストペンギン",
+        "info": "牡2",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "バトルディサイシブ",
+        "info": "牝2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "カセノライジング",
+        "info": "牡2",
+        "jockey": "黛弘人",
+        "scratched": false
+      },
+      {
+        "name": "スタールーラー",
+        "info": "牝2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "カイノアカフジ",
+        "info": "牡2",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "クルーズキャプテン",
+        "info": "牡2",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "エスライン",
+        "info": "牝2",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "カーミントラウム",
+        "info": "牡2",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "アルーアウインド",
+        "info": "牡2",
+        "jockey": "岩田康誠",
+        "scratched": false
+      },
+      {
+        "name": "ライラザハビーヤ",
+        "info": "牡2",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "ボーヴァン",
+        "info": "牡2",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "ナヴィールドール",
+        "info": "牝2",
+        "jockey": "石橋脩",
+        "scratched": false
+      },
+      {
+        "name": "セドゥクトーラ",
+        "info": "牝2",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "エレシュキガル",
+        "info": "牝2",
+        "jockey": "武藤雅",
+        "scratched": false
+      },
+      {
+        "name": "ロイヤルブラック",
+        "info": "牡2",
+        "jockey": "野中悠太",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 6R",
+    "venue": "中山",
+    "raceNum": "6R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "ダート",
+    "distance": "1200",
+    "weightType": "馬齢",
+    "horseCount": 15,
+    "horses": [
+      {
+        "name": "クランユニティ",
+        "info": "牝2",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "ココエクラ",
+        "info": "牝2",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "ボンジュールショウ",
+        "info": "牡2",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "シリウスザナイト",
+        "info": "牡2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ララマルベック",
+        "info": "牡2",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "スペースコースト",
+        "info": "牝2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "ジャクヤク",
+        "info": "牝2",
+        "jockey": "嶋田純次",
+        "scratched": false
+      },
+      {
+        "name": "ラブフォーリア",
+        "info": "牝2",
+        "jockey": "松岡正海",
+        "scratched": false
+      },
+      {
+        "name": "シュッセガシラ",
+        "info": "牝2",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "トレジャーチェスト",
+        "info": "牝2",
+        "jockey": "吉田豊",
+        "scratched": false
+      },
+      {
+        "name": "エトワールレーヌ",
+        "info": "牝2",
+        "jockey": "杉原誠人",
+        "scratched": false
+      },
+      {
+        "name": "チイサナコイノウタ",
+        "info": "牝2",
+        "jockey": "内田博幸",
+        "scratched": false
+      },
+      {
+        "name": "キタノマイスター",
+        "info": "牝2",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "キタノウィザード",
+        "info": "牝2",
+        "jockey": "木幡育也",
+        "scratched": false
+      },
+      {
+        "name": "セニトアスール",
+        "info": "牡2",
+        "jockey": "武藤雅",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 7R",
+    "venue": "中山",
+    "raceNum": "7R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "テンダネス",
+        "info": "牡2",
+        "jockey": "水沼元輝",
+        "scratched": false
+      },
+      {
+        "name": "ローズエクエス",
+        "info": "牡2",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "ベルウッドスーパー",
+        "info": "牡2",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "プリンシパルギフト",
+        "info": "牡2",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "ウィルステート",
+        "info": "牡2",
+        "jockey": "石川裕紀",
+        "scratched": false
+      },
+      {
+        "name": "スカイミラー",
+        "info": "牡2",
+        "jockey": "石橋脩",
+        "scratched": false
+      },
+      {
+        "name": "ファイナルラッキー",
+        "info": "牡2",
+        "jockey": "武藤雅",
+        "scratched": false
+      },
+      {
+        "name": "ディアナノヴァ",
+        "info": "牝2",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "アニーリング",
+        "info": "牝2",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "ソウカイウォーリア",
+        "info": "牡2",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "アンベールフォート",
+        "info": "牝2",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "コスモベスケーデン",
+        "info": "牝2",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "リアライズプリマ",
+        "info": "牝2",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "トモジャシャカ",
+        "info": "牡2",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "ゴーゴーアキラ",
+        "info": "牡2",
+        "jockey": "岩田康誠",
+        "scratched": false
+      },
+      {
+        "name": "エコロテラ",
+        "info": "牡2",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 8R",
+    "venue": "中山",
+    "raceNum": "8R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ノアチュロス",
+        "info": "牝4",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "タマモブレイキン",
+        "info": "牡3",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ヴァンデスペランス",
+        "info": "牡3",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "ロードスカイブルー",
+        "info": "牡4",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "キープオントップ",
+        "info": "牡4",
+        "jockey": "江田照男",
+        "scratched": false
+      },
+      {
+        "name": "コスモフレディ",
+        "info": "牡5",
+        "jockey": "武藤雅",
+        "scratched": false
+      },
+      {
+        "name": "シニャンガ",
+        "info": "牝3",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "サイモフェーン",
+        "info": "牡3",
+        "jockey": "内田博幸",
+        "scratched": false
+      },
+      {
+        "name": "エコロガノン",
+        "info": "牡3",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "クルビデンス",
+        "info": "牡3",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "オウケンハニー",
+        "info": "牝3",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "スーパーホース",
+        "info": "セ4",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "ジャクソン",
+        "info": "牡6",
+        "jockey": "木幡初也",
+        "scratched": false
+      },
+      {
+        "name": "サムシングニュー",
+        "info": "牡3",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "セントゴーデンス",
+        "info": "セ3",
+        "jockey": "野中悠太",
+        "scratched": false
+      },
+      {
+        "name": "ジオストラテジー",
+        "info": "牡3",
+        "jockey": "木幡巧也",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "チバテレ杯",
+    "venue": "中山",
+    "raceNum": "9R",
+    "ageLimit": "3歳上 牝",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "2000",
+    "weightType": "定量",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "ブラックルビー",
+        "info": "牝4",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "グレイトクラウン",
+        "info": "牝5",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "サラスヴァティー",
+        "info": "牝4",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "ホウオウシンデレラ",
+        "info": "牝5",
+        "jockey": "丸田恭介",
+        "scratched": false
+      },
+      {
+        "name": "オモイヲノセテ",
+        "info": "牝3",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "レッセパッセ",
+        "info": "牝5",
+        "jockey": "武藤雅",
+        "scratched": false
+      },
+      {
+        "name": "ミラーダカリエンテ",
+        "info": "牝4",
+        "jockey": "石橋脩",
+        "scratched": false
+      },
+      {
+        "name": "ラブリーリディア",
+        "info": "牝4",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "アメティスタ",
+        "info": "牝3",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "ミツカネベネラ",
+        "info": "牝3",
+        "jockey": "野中悠太",
+        "scratched": false
+      },
+      {
+        "name": "カーヴドヴァン",
+        "info": "牝3",
+        "jockey": "長浜鴻緒",
+        "scratched": false
+      },
+      {
+        "name": "アストリル",
+        "info": "牝3",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "プリムツァール",
+        "info": "牝4",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "マイスターヴェルク",
+        "info": "牝4",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "アリスメティーク",
+        "info": "牝4",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "イクシード",
+        "info": "牝3",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "コスモイシュタル",
+        "info": "牝4",
+        "jockey": "松岡正海",
+        "scratched": false
+      },
+      {
+        "name": "フレキシブル",
+        "info": "牝3",
+        "jockey": "岩田康誠",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "北総ステークス",
+    "venue": "中山",
+    "raceNum": "10R",
+    "ageLimit": "3歳上",
+    "raceClass": "3勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "定量",
+    "horseCount": 10,
+    "horses": [
+      {
+        "name": "シーズザスローン",
+        "info": "牡3",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "ヴァナルガンド",
+        "info": "牡6",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "メディチパワー",
+        "info": "牡3",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "オレデイイノカ",
+        "info": "牡8",
+        "jockey": "内田博幸",
+        "scratched": false
+      },
+      {
+        "name": "プレシャスデイ",
+        "info": "牡4",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "キョウエイフロイデ",
+        "info": "牝5",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "エリカサファイア",
+        "info": "牝5",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "ホウオウバリスタ",
+        "info": "牡7",
+        "jockey": "野中悠太",
+        "scratched": false
+      },
+      {
+        "name": "サトミノエンジェル",
+        "info": "牡4",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ラフエイジアン",
+        "info": "セ6",
+        "jockey": "岩田康誠",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "ディセンバーステークス",
+    "venue": "中山",
+    "raceNum": "11R",
+    "ageLimit": "3歳上",
+    "raceClass": "OP(L)",
+    "track": "芝",
+    "distance": "1800",
+    "weightType": "別定",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "シンハナーダ",
+        "info": "セ5",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "ダイシンヤマト",
+        "info": "牡6",
+        "jockey": "岩田康誠",
+        "scratched": false
+      },
+      {
+        "name": "ショウナンマグマ",
+        "info": "セ7",
+        "jockey": "石橋脩",
+        "scratched": false
+      },
+      {
+        "name": "テリオスララ",
+        "info": "牝4",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "ハワイアンティアレ",
+        "info": "牝5",
+        "jockey": "松岡正海",
+        "scratched": false
+      },
+      {
+        "name": "アマイ",
+        "info": "牝6",
+        "jockey": "江田照男",
+        "scratched": false
+      },
+      {
+        "name": "ラーンザロープス",
+        "info": "牝5",
+        "jockey": "石川裕紀",
+        "scratched": false
+      },
+      {
+        "name": "マイネルケレリウス",
+        "info": "牡6",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "ビーアストニッシド",
+        "info": "牡7",
+        "jockey": "原田和真",
+        "scratched": false
+      },
+      {
+        "name": "ミラビリスマジック",
+        "info": "牝5",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "ヴァルキリーバース",
+        "info": "牝4",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "オニャンコポン",
+        "info": "セ7",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "マイネルオーシャン",
+        "info": "牡5",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "フレミングフープ",
+        "info": "牝5",
+        "jockey": "杉原誠人",
+        "scratched": false
+      },
+      {
+        "name": "キャントウェイト",
+        "info": "牡5",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "シルトホルン",
+        "info": "牡6",
+        "jockey": "大野拓弥",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中山 12R",
+    "venue": "中山",
+    "raceNum": "12R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ルールザウェイヴ",
+        "info": "牝3",
+        "jockey": "マーカン",
+        "scratched": false
+      },
+      {
+        "name": "アルバンヌ",
+        "info": "牝3",
+        "jockey": "江田照男",
+        "scratched": false
+      },
+      {
+        "name": "イヌボウノウタゴエ",
+        "info": "牝3",
+        "jockey": "三浦皇成",
+        "scratched": false
+      },
+      {
+        "name": "エイヨーアメジスト",
+        "info": "牝4",
+        "jockey": "丸山元気",
+        "scratched": false
+      },
+      {
+        "name": "スマイルカーブ",
+        "info": "牝3",
+        "jockey": "菊沢一樹",
+        "scratched": false
+      },
+      {
+        "name": "コスモキャバリエ",
+        "info": "牡4",
+        "jockey": "丹内祐次",
+        "scratched": false
+      },
+      {
+        "name": "ブライティアダイヤ",
+        "info": "牝5",
+        "jockey": "佐々木大",
+        "scratched": false
+      },
+      {
+        "name": "ツルマウカタチ",
+        "info": "牡5",
+        "jockey": "嶋田純次",
+        "scratched": false
+      },
+      {
+        "name": "レッドレナート",
+        "info": "牡5",
+        "jockey": "横山和生",
+        "scratched": false
+      },
+      {
+        "name": "ウインイザナミ",
+        "info": "牝4",
+        "jockey": "小林美駒",
+        "scratched": false
+      },
+      {
+        "name": "ソニックライン",
+        "info": "セ5",
+        "jockey": "荻野極",
+        "scratched": false
+      },
+      {
+        "name": "ジーネキング",
+        "info": "牡3",
+        "jockey": "菅原明良",
+        "scratched": false
+      },
+      {
+        "name": "コスモオピニオン",
+        "info": "牡6",
+        "jockey": "木幡巧也",
+        "scratched": false
+      },
+      {
+        "name": "ダノンプレサージュ",
+        "info": "牝3",
+        "jockey": "大野拓弥",
+        "scratched": false
+      },
+      {
+        "name": "パワースナッチ",
+        "info": "牡4",
+        "jockey": "プーシャ",
+        "scratched": false
+      },
+      {
+        "name": "フミサウンド",
+        "info": "牡6",
+        "jockey": "木幡初也",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中京 1R",
+    "venue": "中京",
+    "raceNum": "1R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 14,
+    "horses": [
+      {
+        "name": "カクシンゴールド",
+        "info": "牡2",
+        "jockey": "和田陽希",
+        "scratched": false
+      },
+      {
+        "name": "サクシードシチー",
+        "info": "牡2",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "レアアース",
+        "info": "牡2",
+        "jockey": "太宰啓介",
+        "scratched": false
+      },
+      {
+        "name": "ヴァンダローム",
+        "info": "牡2",
+        "jockey": "加藤祥太",
+        "scratched": false
+      },
+      {
+        "name": "マルジョレーヌ",
+        "info": "牝2",
+        "jockey": "柴田大知",
+        "scratched": false
+      },
+      {
+        "name": "アポカリプト",
+        "info": "牡2",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "ブレイヴモナーク",
+        "info": "牡2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "アイデア",
+        "info": "牡2",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "ミンコフスキー",
+        "info": "牡2",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "カリスマン",
+        "info": "セ2",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ストロングボイス",
+        "info": "牡2",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "ノヴァアクレイム",
+        "info": "牡2",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "サウザンボム",
+        "info": "牡2",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "ナニワダマシイ",
+        "info": "牡2",
+        "jockey": "石田拓郎",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中京 2R",
+    "venue": "中京",
+    "raceNum": "2R",
+    "ageLimit": "3歳上 牝",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ミヤジマナ",
+        "info": "牝4",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "カフジラクレット",
+        "info": "牝3",
+        "jockey": "塚本征吾",
+        "scratched": false
+      },
+      {
+        "name": "ダンシングドール",
+        "info": "牝3",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "アンジェラス",
+        "info": "牝3",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "スタートレイン",
+        "info": "牝3",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "フィアーブル",
+        "info": "牝3",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "タガノアルブラック",
+        "info": "牝3",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "キンダープンシュ",
+        "info": "牝3",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "メイショウナナユキ",
+        "info": "牝3",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "ピースフルワールド",
+        "info": "牝5",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "スーパーガール",
+        "info": "牝3",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "ノーブルクロンヌ",
+        "info": "牝3",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "ワンダーイロネ",
+        "info": "牝4",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ルージュダリア",
+        "info": "牝3",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "タガノプディング",
+        "info": "牝3",
+        "jockey": "太宰啓介",
+        "scratched": false
+      },
+      {
+        "name": "ゴールドドレッサ",
+        "info": "牝3",
+        "jockey": "石田拓郎",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中京 3R",
+    "venue": "中京",
+    "raceNum": "3R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1900",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "サイン",
+        "info": "牡3",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "スナークシャラク",
+        "info": "牡3",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "ケナゲ",
+        "info": "牝3",
+        "jockey": "吉田隼人",
+        "scratched": false
+      },
+      {
+        "name": "アスクドゥチャンプ",
+        "info": "牡3",
+        "jockey": "和田陽希",
+        "scratched": false
+      },
+      {
+        "name": "モヴレクス",
+        "info": "牡5",
+        "jockey": "荻野琢真",
+        "scratched": false
+      },
+      {
+        "name": "レッドシュテルン",
+        "info": "セ4",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "テイエムスターラン",
+        "info": "牡3",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "オルブライト",
+        "info": "牡3",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ロードスタニング",
+        "info": "牡3",
+        "jockey": "長岡禎仁",
+        "scratched": false
+      },
+      {
+        "name": "トゥントゥントゥン",
+        "info": "牡3",
+        "jockey": "大久保友",
+        "scratched": false
+      },
+      {
+        "name": "ドラゴンパッセ",
+        "info": "牡3",
+        "jockey": "柴田大知",
+        "scratched": false
+      },
+      {
+        "name": "ベルウッドピース",
+        "info": "セ3",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "フォーオール",
+        "info": "セ3",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "ユキノサイエンス",
+        "info": "牝3",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "ジャスティンダラス",
+        "info": "牡3",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "ゴールドコット",
+        "info": "牡3",
+        "jockey": "角田大和",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中京 4R",
+    "venue": "中京",
+    "raceNum": "4R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "芝",
+    "distance": "1400",
+    "weightType": "馬齢",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "ナリタライズ",
+        "info": "牡2",
+        "jockey": "和田陽希",
+        "scratched": false
+      },
+      {
+        "name": "サマーキューピッド",
+        "info": "牝2",
+        "jockey": "塚本征吾",
+        "scratched": false
+      },
+      {
+        "name": "ジョルティーニ",
+        "info": "牝2",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "マリアネーラ",
+        "info": "牝2",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "リヴィエラヴィル",
+        "info": "牝2",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "レインボースター",
+        "info": "牝2",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "エコログレイス",
+        "info": "牝2",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "ノルトハウゼン",
+        "info": "牡2",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "ランゲ",
+        "info": "牝2",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "ミクニルミナス",
+        "info": "牡2",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "クラフティ",
+        "info": "牝2",
+        "jockey": "亀田温心",
+        "scratched": false
+      },
+      {
+        "name": "アンスラレイ",
+        "info": "牝2",
+        "jockey": "荻野琢真",
+        "scratched": false
+      },
+      {
+        "name": "ヘルズゲート",
+        "info": "牡2",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "マヴリスキア",
+        "info": "牝2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "ブレイズカルナバル",
+        "info": "牡2",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "ニシノタカオ",
+        "info": "牡2",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "フロレゾンシチー",
+        "info": "牡2",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "トゥルーライフ",
+        "info": "牝2",
+        "jockey": "田口貫太",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中京 5R",
+    "venue": "中京",
+    "raceNum": "5R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "芝",
+    "distance": "1400",
+    "weightType": "馬齢",
+    "horseCount": 17,
+    "horses": [
+      {
+        "name": "テーオーテスラ",
+        "info": "牡2",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "アスクカツカレー",
+        "info": "牡2",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "ラディアンスララ",
+        "info": "牝2",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "マルモリサンライズ",
+        "info": "牝2",
+        "jockey": "泉谷楓真",
+        "scratched": false
+      },
+      {
+        "name": "ウインエレノア",
+        "info": "牝2",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "サフランルビー",
+        "info": "牝2",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "シェリールリアン",
+        "info": "牝2",
+        "jockey": "吉田隼人",
+        "scratched": false
+      },
+      {
+        "name": "ハクサンギルド",
+        "info": "牡2",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "ヴェトラータ",
+        "info": "牡2",
+        "jockey": "川端海翼",
+        "scratched": false
+      },
+      {
+        "name": "シーサイドステップ",
+        "info": "牝2",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "リープハーベン",
+        "info": "牝2",
+        "jockey": "柴田大知",
+        "scratched": false
+      },
+      {
+        "name": "フェアディスタンス",
+        "info": "牝2",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "メティステラ",
+        "info": "牝2",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "サイドポンツーン",
+        "info": "牡2",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "カーソンスルー",
+        "info": "牝2",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "クリムゾンヒート",
+        "info": "牡2",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "ヴェロキタス",
+        "info": "牡2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中京 6R",
+    "venue": "中京",
+    "raceNum": "6R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "タイセイレグノ",
+        "info": "セ4",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "クアッドフォルツァ",
+        "info": "牡3",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "マーゴットバディ",
+        "info": "セ3",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ヤマカツレオン",
+        "info": "セ9",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "インシオン",
+        "info": "牡3",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "カシノスパーク",
+        "info": "牡3",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ナウオアネヴァー",
+        "info": "牡3",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ムーランオランジュ",
+        "info": "牡3",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "ギャランドゥ",
+        "info": "牡4",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "ウォーターリーダー",
+        "info": "牡6",
+        "jockey": "和田陽希",
+        "scratched": false
+      },
+      {
+        "name": "ホウオウブライツ",
+        "info": "牡4",
+        "jockey": "大久保友",
+        "scratched": false
+      },
+      {
+        "name": "アイスブレイカー",
+        "info": "牡5",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "ホノボノ",
+        "info": "牡3",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "ワールドブレイヴ",
+        "info": "牡3",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "ユーウェイン",
+        "info": "セ4",
+        "jockey": "小林脩斗",
+        "scratched": false
+      },
+      {
+        "name": "コスモシェルベット",
+        "info": "牡4",
+        "jockey": "泉谷楓真",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中京 7R",
+    "venue": "中京",
+    "raceNum": "7R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ショウナンラウール",
+        "info": "牝5",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "キイチムーブメント",
+        "info": "セ3",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ガラスノブルース",
+        "info": "牡5",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "シークザドリーム",
+        "info": "牡4",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "マテンロウミラクル",
+        "info": "牡5",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "ポッドロルフ",
+        "info": "牡4",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "ガーデンカメリア",
+        "info": "牝5",
+        "jockey": "川端海翼",
+        "scratched": false
+      },
+      {
+        "name": "プリンセスモコ",
+        "info": "牝3",
+        "jockey": "和田陽希",
+        "scratched": false
+      },
+      {
+        "name": "リーゼントジェイド",
+        "info": "セ5",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "テーオーカイザー",
+        "info": "牡3",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "ウォーターパラディ",
+        "info": "牡4",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "カルネヴァーレ",
+        "info": "牝5",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "サントルドパリ",
+        "info": "牡3",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "インディゴ",
+        "info": "セ4",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "レフレール",
+        "info": "牡3",
+        "jockey": "柴田大知",
+        "scratched": false
+      },
+      {
+        "name": "コーシューパンジャ",
+        "info": "牡4",
+        "jockey": "今村聖奈",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "中京 8R",
+    "venue": "中京",
+    "raceNum": "8R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "定量",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ティピティーナ",
+        "info": "牝4",
+        "jockey": "伊藤工真",
+        "scratched": false
+      },
+      {
+        "name": "ブルースカイブルー",
+        "info": "牡3",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "レッドパラジウム",
+        "info": "牡3",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "ザバルガド",
+        "info": "牝3",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ゴールドブレス",
+        "info": "セ5",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "アイアムアヒーロー",
+        "info": "牡3",
+        "jockey": "遠藤汰月",
+        "scratched": false
+      },
+      {
+        "name": "ミッションルース",
+        "info": "牡5",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "ショウナンマリーナ",
+        "info": "牝4",
+        "jockey": "石神深道",
+        "scratched": false
+      },
+      {
+        "name": "ギルトエッジ",
+        "info": "牡5",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "ウィズマスタング",
+        "info": "牡4",
+        "jockey": "石田拓郎",
+        "scratched": false
+      },
+      {
+        "name": "アドマイヤウルトラ",
+        "info": "牡3",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "モルニケ",
+        "info": "牝3",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "ベルフラム",
+        "info": "牝3",
+        "jockey": "森田誠也",
+        "scratched": false
+      },
+      {
+        "name": "ダーコ",
+        "info": "牝3",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "プチプランス",
+        "info": "牡4",
+        "jockey": "塚本征吾",
+        "scratched": false
+      },
+      {
+        "name": "ゴッドアイ",
+        "info": "牝3",
+        "jockey": "菱田裕二",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "寒椿賞",
+    "venue": "中京",
+    "raceNum": "9R",
+    "ageLimit": "2歳",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ヤングゼネラル",
+        "info": "牡2",
+        "jockey": "塚本征吾",
+        "scratched": false
+      },
+      {
+        "name": "パッションシーザー",
+        "info": "牡2",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "アヴナント",
+        "info": "牝2",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "マルモリマイベスト",
+        "info": "牡2",
+        "jockey": "泉谷楓真",
+        "scratched": false
+      },
+      {
+        "name": "ペアスターロード",
+        "info": "牡2",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "セイラルレモン",
+        "info": "牡2",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "コンテミュール",
+        "info": "牝2",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "パストザクラウン",
+        "info": "牝2",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "ルージュミスティカ",
+        "info": "牝2",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "ピウモッソ",
+        "info": "牝2",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "イチネンハナグミ",
+        "info": "牡2",
+        "jockey": "川又賢治",
+        "scratched": false
+      },
+      {
+        "name": "デザートキャンドル",
+        "info": "牝2",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "ウンディーネ",
+        "info": "牝2",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "ゴールデンレシオ",
+        "info": "牡2",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "ソラティオ",
+        "info": "牝2",
+        "jockey": "柴田大知",
+        "scratched": false
+      },
+      {
+        "name": "クロリス",
+        "info": "牝2",
+        "jockey": "小崎綾也",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "名古屋日刊スポーツ杯",
+    "venue": "中京",
+    "raceNum": "10R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "2000",
+    "weightType": "定量",
+    "horseCount": 14,
+    "horses": [
+      {
+        "name": "ステイクラッシー",
+        "info": "牝4",
+        "jockey": "細川智史",
+        "scratched": false
+      },
+      {
+        "name": "ハルフロンティア",
+        "info": "牡4",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ミッキージャンプ",
+        "info": "牡3",
+        "jockey": "高杉吏麒",
+        "scratched": false
+      },
+      {
+        "name": "メイショウピリカ",
+        "info": "牝4",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "サトノアイボリー",
+        "info": "牡3",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "メイショウアイル",
+        "info": "牡4",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "ジェットブレード",
+        "info": "牡4",
+        "jockey": "塚本征吾",
+        "scratched": false
+      },
+      {
+        "name": "デファイ",
+        "info": "牝5",
+        "jockey": "小林脩斗",
+        "scratched": false
+      },
+      {
+        "name": "エリーナストーム",
+        "info": "牝4",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "ヴォワラクテ",
+        "info": "牝4",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "コリカンチャ",
+        "info": "セ4",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "マテンロウギフト",
+        "info": "牡4",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "レーヴドレフォン",
+        "info": "牝5",
+        "jockey": "古川奈穂",
+        "scratched": false
+      },
+      {
+        "name": "スイートオレンジ",
+        "info": "牝4",
+        "jockey": "吉田隼人",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "コールドムーンステークス",
+    "venue": "中京",
+    "raceNum": "11R",
+    "ageLimit": "3歳上",
+    "raceClass": "ｵｰﾌﾟﾝ",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "別定",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ナイトアクアリウム",
+        "info": "牡6",
+        "jockey": "長岡禎仁",
+        "scratched": false
+      },
+      {
+        "name": "バトゥーキ",
+        "info": "牡6",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "ドラゴンテイラー",
+        "info": "牡4",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "フェルヴェンテ",
+        "info": "牡6",
+        "jockey": "国分恭介",
+        "scratched": false
+      },
+      {
+        "name": "ピエマンソン",
+        "info": "牡4",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "アスクアイルビゼア",
+        "info": "牡5",
+        "jockey": "古川奈穂",
+        "scratched": false
+      },
+      {
+        "name": "マジッククッキー",
+        "info": "牡3",
+        "jockey": "小沢大仁",
+        "scratched": false
+      },
+      {
+        "name": "スマートジュリアス",
+        "info": "牡3",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "モンブランミノル",
+        "info": "牡5",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "メイクアリープ",
+        "info": "牡7",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "オウギノカナメ",
+        "info": "牡6",
+        "jockey": "佐藤翔馬",
+        "scratched": false
+      },
+      {
+        "name": "ゲイルライダー",
+        "info": "牡4",
+        "jockey": "鮫島良太",
+        "scratched": false
+      },
+      {
+        "name": "エスカル",
+        "info": "牡5",
+        "jockey": "塚本征吾",
+        "scratched": false
+      },
+      {
+        "name": "ルクスデイジー",
+        "info": "牝4",
+        "jockey": "角田大和",
+        "scratched": false
+      },
+      {
+        "name": "ヨリノレジェンド",
+        "info": "牡4",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "クインズデネブ",
+        "info": "牝5",
+        "jockey": "吉田隼人",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "尾張特別",
+    "venue": "中京",
+    "raceNum": "12R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "1400",
+    "weightType": "ハンデ",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "ステキサプライズ",
+        "info": "牡3",
+        "jockey": "今村聖奈",
+        "scratched": false
+      },
+      {
+        "name": "レイククレセント",
+        "info": "牝5",
+        "jockey": "塚本征吾",
+        "scratched": false
+      },
+      {
+        "name": "キャッスルレイク",
+        "info": "牝4",
+        "jockey": "田口貫太",
+        "scratched": false
+      },
+      {
+        "name": "アロンソア",
+        "info": "牡3",
+        "jockey": "長岡禎仁",
+        "scratched": false
+      },
+      {
+        "name": "ブルーサンセット",
+        "info": "牝4",
+        "jockey": "亀田温心",
+        "scratched": false
+      },
+      {
+        "name": "サディーク",
+        "info": "牝4",
+        "jockey": "鮫島良太",
+        "scratched": false
+      },
+      {
+        "name": "ネッタイヤライ",
+        "info": "牡3",
+        "jockey": "吉田隼人",
+        "scratched": false
+      },
+      {
+        "name": "セルズパワー",
+        "info": "牡4",
+        "jockey": "酒井学",
+        "scratched": false
+      },
+      {
+        "name": "メイケイバートン",
+        "info": "牡7",
+        "jockey": "柴田裕一",
+        "scratched": false
+      },
+      {
+        "name": "ビッグフラワー",
+        "info": "牡5",
+        "jockey": "松本大輝",
+        "scratched": false
+      },
+      {
+        "name": "アスクドリームモア",
+        "info": "牡6",
+        "jockey": "菱田裕二",
+        "scratched": false
+      },
+      {
+        "name": "ムーンライトダイヤ",
+        "info": "牝3",
+        "jockey": "秋山稔樹",
+        "scratched": false
+      },
+      {
+        "name": "レッドバレンティア",
+        "info": "牡6",
+        "jockey": "小崎綾也",
+        "scratched": false
+      },
+      {
+        "name": "チュウワメロディー",
+        "info": "牡3",
+        "jockey": "鮫島克駿",
+        "scratched": false
+      },
+      {
+        "name": "クォーツァイト",
+        "info": "牝5",
+        "jockey": "河原田菜",
+        "scratched": false
+      },
+      {
+        "name": "ワインクーラー",
+        "info": "牝4",
+        "jockey": "富田暁",
+        "scratched": false
+      },
+      {
+        "name": "ストレイトアスク",
+        "info": "牝5",
+        "jockey": "西塚洸二",
+        "scratched": false
+      },
+      {
+        "name": "ストップザタイム",
+        "info": "セ7",
+        "jockey": "国分恭介",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "阪神 1R",
+    "venue": "阪神",
+    "raceNum": "1R",
+    "ageLimit": "2歳 牝",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 10,
+    "horses": [
+      {
+        "name": "ツーエムマドンナ",
+        "info": "牝2",
+        "jockey": "高倉稜",
+        "scratched": false
+      },
+      {
+        "name": "キャンディデイト",
+        "info": "牝2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "エーゲフレイバー",
+        "info": "牝2",
+        "jockey": "川須栄彦",
+        "scratched": false
+      },
+      {
+        "name": "ソーハッピー",
+        "info": "牝2",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "ディアサンライズ",
+        "info": "牝2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "シブレット",
+        "info": "牝2",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "アストラルライト",
+        "info": "牝2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "テムバンヴァン",
+        "info": "牝2",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "ヒガンバナ",
+        "info": "牝2",
+        "jockey": "城戸義政",
+        "scratched": false
+      },
+      {
+        "name": "グロウビルド",
+        "info": "牝2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "阪神 2R",
+    "venue": "阪神",
+    "raceNum": "2R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1200",
+    "weightType": "馬齢",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ニホンピロブルース",
+        "info": "牡2",
+        "jockey": "川須栄彦",
+        "scratched": false
+      },
+      {
+        "name": "スターペスアサミ",
+        "info": "牝2",
+        "jockey": "Ｍ．デム",
+        "scratched": false
+      },
+      {
+        "name": "カツダルマ",
+        "info": "牡2",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "ニドヅケキンシ",
+        "info": "牡2",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "タイガーストリート",
+        "info": "牝2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "キュウダイメ",
+        "info": "牡2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "トップエンドパワー",
+        "info": "牡2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "タマコイファルコン",
+        "info": "セ2",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "タイセイプリュム",
+        "info": "牝2",
+        "jockey": "横山琉人",
+        "scratched": false
+      },
+      {
+        "name": "ダルマレッド",
+        "info": "牡2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ジャスコヒラリアス",
+        "info": "牡2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "ガリー",
+        "info": "牝2",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "カンソウシタイナ",
+        "info": "牡2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "トラゲット",
+        "info": "牡2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ホーショプレート",
+        "info": "牡2",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "ナムラレーヴ",
+        "info": "牝2",
+        "jockey": "城戸義政",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "阪神 3R",
+    "venue": "阪神",
+    "raceNum": "3R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "馬齢",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "アシャカブラーヴ",
+        "info": "牡2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "トルネードサンダー",
+        "info": "牝2",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "ルーメンルーナエ",
+        "info": "牡2",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "ナムラファロス",
+        "info": "牡2",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "ナックカナロア",
+        "info": "牡2",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "ブレイズベイ",
+        "info": "牝2",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "サーモダイナミクス",
+        "info": "牡2",
+        "jockey": "横山琉人",
+        "scratched": false
+      },
+      {
+        "name": "トロフィーズ",
+        "info": "牝2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "アスクゴクジョウ",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "テンハッピー",
+        "info": "牡2",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "コスモクラウン",
+        "info": "牡2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "セイウンランウェイ",
+        "info": "牝2",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "エドッコ",
+        "info": "牡2",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "タワーウマザンマイ",
+        "info": "牡2",
+        "jockey": "藤懸貴志",
+        "scratched": false
+      },
+      {
+        "name": "コジアン",
+        "info": "牡2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "クリノアペイロン",
+        "info": "牡2",
+        "jockey": "川須栄彦",
+        "scratched": false
+      },
+      {
+        "name": "ダヌラーサナ",
+        "info": "牝2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "マーガライト",
+        "info": "牝2",
+        "jockey": "横山武史",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "阪神 4R",
+    "venue": "阪神",
+    "raceNum": "4R",
+    "ageLimit": "2歳",
+    "raceClass": "未勝利",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 10,
+    "horses": [
+      {
+        "name": "オメガマサヤ",
+        "info": "牡2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "クラウドレススカイ",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "ラストモーメント",
+        "info": "牡2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "ショーヴェントス",
+        "info": "牡2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "レイデアルマス",
+        "info": "牡2",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "メイクアマーク",
+        "info": "セ2",
+        "jockey": "古川吉洋",
+        "scratched": false
+      },
+      {
+        "name": "ボードゥロレーヌ",
+        "info": "牡2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ジュンヴァグネル",
+        "info": "牡2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "マーノマエストロ",
+        "info": "牡2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ウォーターケプリ",
+        "info": "牡2",
+        "jockey": "浜中俊",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "阪神 5R",
+    "venue": "阪神",
+    "raceNum": "5R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "芝",
+    "distance": "1800",
+    "weightType": "馬齢",
+    "horseCount": 13,
+    "horses": [
+      {
+        "name": "キタノビスケッツ",
+        "info": "牡2",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "アイスレグルス",
+        "info": "牡2",
+        "jockey": "横山琉人",
+        "scratched": false
+      },
+      {
+        "name": "ミクニオブカイザー",
+        "info": "牡2",
+        "jockey": "横山典弘",
+        "scratched": false
+      },
+      {
+        "name": "ウイントリスタン",
+        "info": "牡2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "メイガスナイト",
+        "info": "牝2",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "サウンドスイープ",
+        "info": "牡2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ラロックガジャック",
+        "info": "牝2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "ショウナンラプソ",
+        "info": "牡2",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "エムズグレイ",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "サトノガウディ",
+        "info": "牡2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "サルフォード",
+        "info": "セ2",
+        "jockey": "藤懸貴志",
+        "scratched": false
+      },
+      {
+        "name": "ランスオブプレッジ",
+        "info": "牝2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ティグリディア",
+        "info": "牝2",
+        "jockey": "西村淳也",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "阪神 6R",
+    "venue": "阪神",
+    "raceNum": "6R",
+    "ageLimit": "2歳",
+    "raceClass": "新馬",
+    "track": "芝",
+    "distance": "1200",
+    "weightType": "馬齢",
+    "horseCount": 14,
+    "horses": [
+      {
+        "name": "ココマーメイド",
+        "info": "牝2",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "マーゴットアテナ",
+        "info": "牝2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ミラクルブレード",
+        "info": "牝2",
+        "jockey": "高倉稜",
+        "scratched": false
+      },
+      {
+        "name": "アムロ",
+        "info": "牡2",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "ベルヴィテス",
+        "info": "牝2",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "クリコアーサー",
+        "info": "牡2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "コンポジション",
+        "info": "牡2",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "メイショウキレイ",
+        "info": "牝2",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "テーオーギフテッド",
+        "info": "牡2",
+        "jockey": "古川吉洋",
+        "scratched": false
+      },
+      {
+        "name": "カムイテーラー",
+        "info": "牝2",
+        "jockey": "浜中俊",
+        "scratched": false
+      },
+      {
+        "name": "ミトムスメ",
+        "info": "牝2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "ダイメイイラン",
+        "info": "牝2",
+        "jockey": "藤懸貴志",
+        "scratched": false
+      },
+      {
+        "name": "サラササンビスタ",
+        "info": "牝2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "ナリタフィン",
+        "info": "牝2",
+        "jockey": "田山旺佑",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "阪神 7R",
+    "venue": "阪神",
+    "raceNum": "7R",
+    "ageLimit": "3歳上",
+    "raceClass": "1勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "2200",
+    "weightType": "定量",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "オープンザパンドラ",
+        "info": "牡3",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "エテルノレガーメ",
+        "info": "牡4",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "パーヴォ",
+        "info": "牡3",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "マサハヤモーブ",
+        "info": "牡4",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "サイモンイロハニー",
+        "info": "牝4",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "リボンインザスカイ",
+        "info": "牝3",
+        "jockey": "横山典弘",
+        "scratched": false
+      },
+      {
+        "name": "ドルチェリターン",
+        "info": "牡4",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "ドマーネ",
+        "info": "牝4",
+        "jockey": "浜中俊",
+        "scratched": false
+      },
+      {
+        "name": "テンダーワーズ",
+        "info": "牝3",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "インドミタビリティ",
+        "info": "牡3",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "エクヴァータル",
+        "info": "牡3",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "ベルシュヴァル",
+        "info": "牝3",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ブラックシャリマー",
+        "info": "牡3",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "チェファルー",
+        "info": "牡3",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "ダイシンラー",
+        "info": "牡4",
+        "jockey": "藤懸貴志",
+        "scratched": false
+      },
+      {
+        "name": "コワンニシタガウ",
+        "info": "牡3",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "フィンガーレイクス",
+        "info": "牡3",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ダノンシーホーク",
+        "info": "牡3",
+        "jockey": "幸英明",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "阪神 8R",
+    "venue": "阪神",
+    "raceNum": "8R",
+    "ageLimit": "3歳上",
+    "raceClass": "2勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "定量",
+    "horseCount": 13,
+    "horses": [
+      {
+        "name": "セイントエルモズ",
+        "info": "牡3",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "ミランド",
+        "info": "牡3",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "クリノフィガロ",
+        "info": "牡5",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "タリエシン",
+        "info": "セ6",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "マハートマーベル",
+        "info": "牡4",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "エアアルチーナ",
+        "info": "牝3",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "フラッシング",
+        "info": "牡5",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ショウナンハウル",
+        "info": "セ5",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "テイエムパイロット",
+        "info": "牡4",
+        "jockey": "川須栄彦",
+        "scratched": false
+      },
+      {
+        "name": "ニシノジェダイ",
+        "info": "牡4",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ロードアマルフィ",
+        "info": "牡3",
+        "jockey": "Ｍ．デム",
+        "scratched": false
+      },
+      {
+        "name": "ジーニアスバローズ",
+        "info": "セ6",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "メイショウヤシマ",
+        "info": "牡4",
+        "jockey": "永島まな",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "御影ステークス",
+    "venue": "阪神",
+    "raceNum": "9R",
+    "ageLimit": "3歳上",
+    "raceClass": "3勝ｸﾗｽ",
+    "track": "ダート",
+    "distance": "1400",
+    "weightType": "ハンデ",
+    "horseCount": 12,
+    "horses": [
+      {
+        "name": "ヤマニンシュラ",
+        "info": "牡4",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "ゴールデンカイト",
+        "info": "牡4",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "ナスノカンゲツ",
+        "info": "セ6",
+        "jockey": "古川吉洋",
+        "scratched": false
+      },
+      {
+        "name": "ポートデラメール",
+        "info": "牝4",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "ニューオーリンズ",
+        "info": "牡4",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ミルテンベルク",
+        "info": "牡5",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "シゲルソロソロ",
+        "info": "牝6",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "カルパ",
+        "info": "牡5",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "モズカトレア",
+        "info": "牝4",
+        "jockey": "藤懸貴志",
+        "scratched": false
+      },
+      {
+        "name": "タマモティーカップ",
+        "info": "牝4",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ウナギノボリ",
+        "info": "牡7",
+        "jockey": "永島まな",
+        "scratched": false
+      },
+      {
+        "name": "スーパージョック",
+        "info": "牡4",
+        "jockey": "松若風馬",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "ベテルギウスステークス",
+    "venue": "阪神",
+    "raceNum": "10R",
+    "ageLimit": "3歳上",
+    "raceClass": "OP(L)",
+    "track": "ダート",
+    "distance": "1800",
+    "weightType": "別定",
+    "horseCount": 16,
+    "horses": [
+      {
+        "name": "ヴァンヤール",
+        "info": "牡8",
+        "jockey": "Ｍ．デム",
+        "scratched": false
+      },
+      {
+        "name": "ソーニーイシュー",
+        "info": "牡5",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "クインズショコラ",
+        "info": "牝4",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ハナウマビーチ",
+        "info": "牡4",
+        "jockey": "横山琉人",
+        "scratched": false
+      },
+      {
+        "name": "キングスコール",
+        "info": "牡4",
+        "jockey": "横山武史",
+        "scratched": false
+      },
+      {
+        "name": "ゴールデンクラウド",
+        "info": "牡4",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "ベルウェザー",
+        "info": "牡5",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "トリポリタニア",
+        "info": "牡4",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "マイノワール",
+        "info": "牡5",
+        "jockey": "浜中俊",
+        "scratched": false
+      },
+      {
+        "name": "アピーリングルック",
+        "info": "牝5",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ミッキーヌチバナ",
+        "info": "牡8",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "シンビリーブ",
+        "info": "牡4",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "リアライズカミオン",
+        "info": "牡4",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "カナルビーグル",
+        "info": "牡4",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "ショウナンバンライ",
+        "info": "牡3",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "サイモンシュバリエ",
+        "info": "牡4",
+        "jockey": "岩田望来",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "朝日杯フューチュリティステークス",
+    "venue": "阪神",
+    "raceNum": "11R",
+    "ageLimit": "2歳",
+    "raceClass": "G1",
+    "track": "芝",
+    "distance": "1600",
+    "weightType": "馬齢",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "ニシノフランケン",
+        "info": "牡2",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "ブルージェイ",
+        "info": "牡2",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "レゾルーティオ",
+        "info": "牡2",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "サトノハクマイ",
+        "info": "牡2",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "ブレイクソロ",
+        "info": "牡2",
+        "jockey": "横山武史",
+        "scratched": false
+      },
+      {
+        "name": "ロンドンガーズ",
+        "info": "牡2",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "ティフォシ",
+        "info": "牡2",
+        "jockey": "Ｍ．デム",
+        "scratched": false
+      },
+      {
+        "name": "イッペイ",
+        "info": "牡2",
+        "jockey": "浜中俊",
+        "scratched": false
+      },
+      {
+        "name": "カレンハウ",
+        "info": "牡2",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "トウシンマジック",
+        "info": "牡2",
+        "jockey": "武豊",
+        "scratched": false
+      },
+      {
+        "name": "ブラッドバローズ",
+        "info": "牡2",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "ラスゲアード",
+        "info": "牡2",
+        "jockey": "北村友一",
+        "scratched": false
+      },
+      {
+        "name": "シェフザーデ",
+        "info": "牡2",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "ボーデコール",
+        "info": "牡2",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "ホウキフジ",
+        "info": "牡2",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "レッドレヴェリー",
+        "info": "牡2",
+        "jockey": "吉村誠之",
+        "scratched": false
+      },
+      {
+        "name": "レッチュベルク",
+        "info": "牡2",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "ディープリメンバー",
+        "info": "牡2",
+        "jockey": "古川吉洋",
+        "scratched": false
+      }
+    ]
+  },
+  {
+    "raceDate": "2026-12-20",
+    "title": "六甲アイランドステークス",
+    "venue": "阪神",
+    "raceNum": "12R",
+    "ageLimit": "3歳上",
+    "raceClass": "3勝ｸﾗｽ",
+    "track": "芝",
+    "distance": "1400",
+    "weightType": "定量",
+    "horseCount": 18,
+    "horses": [
+      {
+        "name": "フォルテム",
+        "info": "牡4",
+        "jockey": "松若風馬",
+        "scratched": false
+      },
+      {
+        "name": "ジョヴィアン",
+        "info": "牡6",
+        "jockey": "松山弘平",
+        "scratched": false
+      },
+      {
+        "name": "チューラワンサ",
+        "info": "牝4",
+        "jockey": "国分優作",
+        "scratched": false
+      },
+      {
+        "name": "ガンマジーティーピ",
+        "info": "牡4",
+        "jockey": "西村淳也",
+        "scratched": false
+      },
+      {
+        "name": "ホウオウシェリー",
+        "info": "牝5",
+        "jockey": "坂井瑠星",
+        "scratched": false
+      },
+      {
+        "name": "ヨウシタンレイ",
+        "info": "牝6",
+        "jockey": "Ｍ．デム",
+        "scratched": false
+      },
+      {
+        "name": "レッドアトレーヴ",
+        "info": "牡5",
+        "jockey": "池添謙一",
+        "scratched": false
+      },
+      {
+        "name": "エヴァンスウィート",
+        "info": "牝5",
+        "jockey": "幸英明",
+        "scratched": false
+      },
+      {
+        "name": "スライビングロード",
+        "info": "牝4",
+        "jockey": "岩田望来",
+        "scratched": false
+      },
+      {
+        "name": "マテンロウサン",
+        "info": "セ4",
+        "jockey": "横山典弘",
+        "scratched": false
+      },
+      {
+        "name": "レッドキングリー",
+        "info": "牡4",
+        "jockey": "ルメール",
+        "scratched": false
+      },
+      {
+        "name": "エルハーベン",
+        "info": "牡3",
+        "jockey": "田山旺佑",
+        "scratched": false
+      },
+      {
+        "name": "ドゥカート",
+        "info": "牡4",
+        "jockey": "原優介",
+        "scratched": false
+      },
+      {
+        "name": "スカイハイ",
+        "info": "牡5",
+        "jockey": "川田将雅",
+        "scratched": false
+      },
+      {
+        "name": "グーテンベルク",
+        "info": "牡4",
+        "jockey": "戸崎圭太",
+        "scratched": false
+      },
+      {
+        "name": "アンダースコア",
+        "info": "牡4",
+        "jockey": "津村明秀",
+        "scratched": false
+      },
+      {
+        "name": "エマヌエーレ",
+        "info": "牡6",
+        "jockey": "斎藤新",
+        "scratched": false
+      },
+      {
+        "name": "ポペット",
+        "info": "牝3",
+        "jockey": "永島まな",
+        "scratched": false
+      }
     ]
   }
 ]
