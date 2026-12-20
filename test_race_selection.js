@@ -63,6 +63,7 @@ context.updateVenueChoices();
 assert.deepEqual(get('raceVenueSelector').options.map(option => option.value), ['', '阪神']);
 get('raceVenueSelector').value = '阪神';
 context.updateRaceChoices();
+assert.equal(get('raceSelector').disabled, false);
 assert.deepEqual(get('raceSelector').options.map(option => option.textContent), ['-- 選択 --', '1R 未勝利', '2R 新馬', '3R 1勝クラス']);
 assert.equal(get('raceDate').value, '2026-12-19');
 get('raceDate').value = '2026-12-20';
