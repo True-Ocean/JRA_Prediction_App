@@ -137,6 +137,7 @@
         .race-choice-row .form-group { min-width: 0; }
         .race-choice-row select, .race-choice-row input { min-width: 0; height: 44px; padding: 0 5px; }
         .race-choice-row select { text-align: center; text-align-last: center; }
+        #condition.needs-attention { border: 2px solid #e08a00; background: #fff7e6; }
         .race-selector-wrap { position: relative; height: 44px; }
         .race-choice-row .race-selector-wrap select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 1; z-index: 1; cursor: pointer; color: transparent; -webkit-text-fill-color: transparent; background: transparent; border-color: transparent; outline: none; }
         #raceSelector option { color: #333; -webkit-text-fill-color: #333; }
@@ -289,7 +290,7 @@
         </div>
         <div class="form-group race-choice-condition">
             <label for="condition">馬場状態</label>
-            <select id="condition" onchange="checkRaceMode()">
+            <select id="condition" onchange="handleConditionChange()">
                 <option value="" selected>-- 選択 --</option>
                 <option>良</option><option>稍重</option><option>重</option><option>不良</option>
             </select>
@@ -462,7 +463,7 @@ function setRaceInformation(race) {
     ['raceClass', 'ageLimit', 'weightType', 'track', 'distance', 'horseCount'].forEach(id => {
         let value = race ? String(race[id] ?? '') : '';
         if (id === 'raceClass') value = value.replace('ｸﾗｽ', 'クラス');
-        if (id === 'ageLimit' && race?.sexRestriction && !value.endsWith(' ' + race.sexRestriction)) value += ' ' + race.sexRestriction;
+        if (id === 'ageLimit' && race?.sexRestriction && race.sexRestriction !== '牡・牝' && !value.endsWith(' ' + race.sexRestriction)) value += ' ' + race.sexRestriction;
         if (value && id === 'distance') value += 'm';
         if (value && id === 'horseCount') value += '頭';
         document.getElementById(id + 'Display').textContent = value;
@@ -472,6 +473,7 @@ function setRaceInformation(race) {
 
 function applySelectedRace(forcedIndex = null) {
     const selector = document.getElementById('raceSelector');
+    document.getElementById('condition').classList.remove('needs-attention');
     const index = forcedIndex !== null ? forcedIndex : selector.value;
     document.getElementById('raceSelectorDisplay').textContent = index === '-1' ? '-- 選択 --' : RACE_LIST[index].raceNum;
     document.getElementById('raceEntries').replaceChildren();
@@ -685,6 +687,17 @@ function validateInputs() {
     };
 }
 
+function handleConditionChange() {
+    const condition = document.getElementById('condition');
+    if (condition.value) {
+        condition.classList.remove('needs-attention');
+        const error = document.getElementById('errorMessage');
+        if (error.innerText === '馬場状態を選んでください。') error.classList.remove('show');
+        if (document.activeElement === condition) condition.blur();
+    }
+    checkRaceMode();
+}
+
 function showHints() {
     const questions = [
         "今日の気分は？", "好きな色は？", "嫌いな食べ物は？", "最近食べたおやつは？",
@@ -744,14 +757,22 @@ function escapeHtml(value) {
 
 function generatePrediction() {
     const errorEl = document.getElementById('errorMessage');
-    const showError = (message) => {
+    const showError = (message, scroll = true) => {
         errorEl.innerText = message;
         errorEl.classList.add('show');
-        errorEl.scrollIntoView({behavior: 'smooth', block: 'center'});
+        if (scroll) errorEl.scrollIntoView({behavior: 'smooth', block: 'center'});
     };
 
     // validateInputs を呼び出し、詳細な判定結果を受け取る
     const status = validateInputs();
+
+    const condition = document.getElementById('condition');
+    if (!condition.value) {
+        showError('馬場状態を選んでください。', false);
+        condition.classList.add('needs-attention');
+        condition.focus();
+        return;
+    }
 
     // --- 優先順位に基づいたエラー判定 ---
 

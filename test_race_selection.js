@@ -12,9 +12,12 @@ function functionSource(name) {
     return match[0];
 }
 function element(tagName = '') {
+    const classes = new Set();
     return {
         tagName, value: '', disabled: false, options: [], style: {}, children: [],
-        classList: {remove() {}, add() {}},
+        classList: {remove(name) { classes.delete(name); }, add(name) { classes.add(name); }, contains(name) { return classes.has(name); }},
+        focus() { context.document.activeElement = this; },
+        blur() { context.document.activeElement = null; },
         setAttribute(name, value) { this[name] = value; },
         add(option) { this.options.push(option); },
         replaceChildren(...children) { this.options = children; this.value = children[0]?.value || ''; this.children = children; },
@@ -44,7 +47,7 @@ const context = {
 };
 vm.createContext(context);
 vm.runInContext('let isRace = false, currentActiveRace = null, currentPredictionText = "";', context);
-vm.runInContext(['getWeekendDates','updateDateChoices','updateVenueChoices','updateRaceChoices','setRaceInformation','applySelectedRace','checkRaceMode','validateInputs','escapeHtml','generatePrediction','getWakuInfo'].map(functionSource).join('\n'), context);
+vm.runInContext(['getWeekendDates','updateDateChoices','updateVenueChoices','updateRaceChoices','setRaceInformation','applySelectedRace','checkRaceMode','validateInputs','handleConditionChange','escapeHtml','generatePrediction','getWakuInfo'].map(functionSource).join('\n'), context);
 context.updateDateChoices(new Date('2026-12-20T01:00:00Z'));
 assert.deepEqual(get('raceDate').options.map(option => option.textContent), ['-- 選択 --', '2026/12/19（土）', '2026/12/20（日）']);
 assert.equal(get('raceDate').value, '2026-12-20');
@@ -78,7 +81,7 @@ assert.equal(get('raceClass').value, 'G1');
 assert.equal(get('raceClassDisplay').textContent, 'G1');
 assert.equal(get('raceInfoPlaceholder').hidden, true);
 assert.equal(get('raceClassItem').hidden, false);
-assert.equal(get('ageLimitDisplay').textContent, '2歳 牡・牝');
+assert.equal(get('ageLimitDisplay').textContent, '2歳');
 context.setRaceInformation({...races[1], ageLimit:'3歳上 牝', sexRestriction:'牝'});
 assert.equal(get('ageLimitDisplay').textContent, '3歳上 牝');
 context.setRaceInformation({...races[1], ageLimit:'3歳上', sexRestriction:'牡・セ'});
@@ -104,7 +107,15 @@ assert.equal(left.children[1].children.length, 3);
 assert.equal(right.children[1].children.length, 2);
 assert.equal(left.children[1].children[1].children[1].children[0].children[0].textContent, '（取消・除外）');
 assert.equal(Boolean(context.validateInputs().raceOk), false);
+context.generatePrediction();
+assert.equal(get('errorMessage').innerText, '馬場状態を選んでください。');
+assert.equal(get('condition').classList.contains('needs-attention'), true);
+assert.equal(context.document.activeElement, get('condition'));
 get('condition').value = '良';
+context.handleConditionChange();
+assert.equal(get('condition').classList.contains('needs-attention'), false);
+assert.equal(get('errorMessage').classList.contains('show'), false);
+assert.equal(context.document.activeElement, null);
 get('word1').value = 'テスト';
 assert.equal(Boolean(context.validateInputs().allOk), true);
 context.generatePrediction();
